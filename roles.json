@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28 15:59 UTC",
- "scanned": 4149,
+ "updated": "2026-11-29 16:02 UTC",
+ "scanned": 4146,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -55,6 +55,32 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-street-group-head-of-brand-marketing-manchester-278571",
+   "title": "Head of Brand Marketing",
+   "company": "Street Group",
+   "location": "Manchester",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/street-group/head-of-brand-marketing-manchester-278571",
+   "score": 68,
+   "matched": [
+    "positioning",
+    "brand strategy",
+    "tone of voice",
+    "head of brand",
+    "brand platform",
+    "brand guidelines",
+    "copywriting",
+    "conversion",
+    "campaign",
+    "ai",
+    "brand team",
+    "briefing"
+   ],
+   "years": null,
+   "summary": "\ud83d\udccdManchester (Hybrid, up to 3 days WFH) | \ud83d\udcb0 \u00a370k-\u00a380k Street Group is a fast moving B2B SaaS business - grown in Manchester but on a UK wide mission to make moving house as easy as buying a car. We\u2019ve recently raised strategic growth investment, and are scaling fast toward an ambitious growth plan. This is a rare chance to take a great brand and make it exceptional. Street Group's brands, Street.co",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
    "title": "Senior Copywriter",
    "company": "Toca Boca AB",
@@ -104,7 +130,7 @@
    "years": null,
    "summary": "About Oscilar Oscilar is building the Agentic Risk Platform\u00e2\u0084\u00a2 for banks and fintechs , reimagining how financial institutions manage fraud, credit risk, compliance and onboarding in the AI era. Our platform brings decisioning, data and AI agents together in one system, so risk teams can make better decisions in real time and automate increasingly complex work. Agent Hub gives them 30+ specialized",
    "first_seen": "2026-11-28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-e0230515-9bbe-4fbd-a183-9444bcd8c56f",
@@ -185,27 +211,29 @@
    "is_new": false
   },
   {
-   "id": "https-jobicy-com-jobs-164609-director-of-brand-strategy",
-   "title": "Director of Brand Strategy",
-   "company": "Who Gives A Crap",
-   "location": "Australia",
-   "url": "https://jobicy.com/jobs/164609-director-of-brand-strategy",
-   "score": 48,
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-jellyfish-senior-creative-social-london-440012",
+   "title": "Senior Creative, Social",
+   "company": "Jellyfish",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-creative-social-london-440012",
+   "score": 45,
    "matched": [
-    "brand positioning",
-    "positioning",
-    "brand strategy",
-    "brand platform",
-    "global brand",
+    "concept",
+    "localisation",
+    "transcreation",
+    "integrated campaign",
     "campaign",
-    "creative team",
-    "briefing",
+    "ai",
+    "mentor",
     "brief",
-    "agency"
+    "agency",
+    "tiktok",
+    "instagram",
+    "reddit"
    ],
    "years": null,
-   "summary": "Not all heroes wear capes \u2014 but plenty of them use toilet paper Want to challenge yourself at a purpose-led scale up AND make a difference in the world? Come join the revolootion! Funny name, serious business We are a leading eco-friendly household essentials business and we donate 50% of our profits to help everyone gain access to clean water and a toilet. As of June 2026, we\u2019ve contributed over ",
-   "first_seen": "2026-11-28",
+   "summary": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and value the unique contributions that each person brings to the table. Jellyfish is a global digital marketing agency; a unique fusion of tech enthusiasts, creative minds, and media and data experts all united to empower our clients along thei",
+   "first_seen": "2026-11-29",
    "is_new": true
   },
   {
@@ -331,6 +359,32 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-saastorm-content-writer-b2b-saas-remote-eu-uk-london-134309",
+   "title": "Content Writer (B2B SaaS, Remote - EU/UK)",
+   "company": "SaaStorm",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/saastorm/content-writer-b2b-saas-remote-eu-uk-london-134309",
+   "score": 37,
+   "matched": [
+    "positioning",
+    "brand voice",
+    "long-form",
+    "seo",
+    "aeo",
+    "conversion",
+    "llm",
+    "ai",
+    "brief",
+    "agency",
+    "b2b",
+    "- asks only 3 years"
+   ],
+   "years": 3,
+   "summary": "SaaStorm is a fully remote organic growth agency for B2B SaaS, headquartered in London with a team spread across Europe. Since founding in 2024, we've grown to work with SaaS companies from pre-seed through Series C. In 2026, we doubled our revenue and grew our team from 4 to 14 full-time people. Now we're ready for ambitious 2027 goals, so we're looking for a Content Writer to join us. What makes",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-backmarket-1a51a66b-f0b4-41c4-a293-071751938f55",
    "title": "Director of Global Communications",
    "company": "backmarket",
@@ -375,31 +429,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-oliver-strategy-director-creative-strategy-financial-services-london-497397",
-   "title": "Strategy Director - Creative Strategy, Financial Services",
-   "company": "OLIVER",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-497397",
-   "score": 33,
-   "matched": [
-    "creative strategy",
-    "conversion",
-    "ai",
-    "thought leadership",
-    "creative team",
-    "briefing",
-    "brief",
-    "in-house",
-    "stakeholder",
-    "retail",
-    "sustainability"
-   ],
-   "years": null,
-   "summary": "Established in 2004, OLIVER is the world's first and only specialist in designing, building, and running bespoke in-house agencies and marketing ecosystems for brands. We partner with over 300 clients in 40+ countries and counting. Our unique model drives creativity and efficiency, allowing us to deliver tailored solutions that resonate deeply with audiences. As a part of The Brandtech Group , we'",
-   "first_seen": "2026-11-28",
-   "is_new": true
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31628289",
    "title": "Creative Strategist, Editorial",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -420,29 +449,6 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-10-22",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-bursonglobalcareers-managing-director-litigation-communications-343228",
-   "title": "Managing Director | Litigation Communications",
-   "company": "Bursonglobalcareers",
-   "location": "Not stated",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bursonglobalcareers/managing-director-litigation-communications-343228",
-   "score": 31,
-   "matched": [
-    "positioning",
-    "go-to-market",
-    "launch",
-    "ai",
-    "thought leadership",
-    "mentor",
-    "agency",
-    "in-house",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h3><strong>Who we are:</strong></h3> <p>Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. When you wor",
-   "first_seen": "2026-11-28",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -488,6 +494,29 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-oliver-strategy-director-creative-strategy-financial-services-london-302482",
+   "title": "Strategy Director - Creative Strategy, Financial Services",
+   "company": "oliver",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/oliver/strategy-director-creative-strategy-financial-services-london-302482",
+   "score": 30,
+   "matched": [
+    "creative strategy",
+    "conversion",
+    "ai",
+    "thought leadership",
+    "creative team",
+    "briefing",
+    "brief",
+    "in-house",
+    "retail"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><p><span data-contrast=\"auto\">Established in 2004, </span><strong><span data-contrast=\"none\">OLIVER</span></strong><span data-contrast=\"auto\"> is the world\u2019s first and only specialist in designing, building, and running bespoke in-house agencies and marketing ecosystems for brands. We partner with over 300 clients in 40+ countries and counting. Our unique model drives cr",
+   "first_seen": "2026-11-29",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Creative Director",
    "company": "mollie",
@@ -528,6 +557,29 @@
    "summary": "Job Description WHAT YOU\u2019LL DO As an Art Director, Beauty, you\u2019ll be responsible for shaping inspiring and commercially relevant beauty content across Editorial, Category Inspiration, and Lookbook productions. Combining strong creative vision with deep beauty expertise, you\u2019ll lead concept development from idea through execution, ensuring every asset reflects the brand\u2019s visual identity and resona",
    "first_seen": "2026-11-20",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-stacks-content-lead-london-33885",
+   "title": "Content Lead",
+   "company": "Stacks",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/stacks/content-lead-london-33885",
+   "score": 28,
+   "matched": [
+    "long-form",
+    "blog",
+    "email",
+    "campaign",
+    "ai",
+    "thought leadership",
+    "agency",
+    "b2b",
+    "fintech"
+   ],
+   "years": null,
+   "summary": "Stacks is building an AI-native platform that reinvents how modern finance teams run the monthly close. The opportunity is massive: every growing company depends on accurate, timely financial data, yet most are still operating with tools and workflows built for a different era. In the last few years, we\u2019ve grown from a team of 2 to 50+ and are on a rapid trajectory. We\u2019ve raised a $23m Series A le",
+   "first_seen": "2026-11-29",
+   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8325146-gh_jid-8325146",
@@ -613,26 +665,6 @@
    "years": 6,
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-creative-director-luxury-presence-1138146",
-   "title": "Creative Director",
-   "company": "Luxury Presence",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
-   "score": 20,
-   "matched": [
-    "seo",
-    "email",
-    "ai",
-    "agency",
-    "in-house",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business. The Opportunity We build the platfo",
-   "first_seen": "2026-11-26",
    "is_new": false
   },
   {
