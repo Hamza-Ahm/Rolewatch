@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 20:00 UTC",
- "scanned": 4158,
+ "updated": "2026-12-02 04:01 UTC",
+ "scanned": 4145,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -303,69 +303,27 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-fr-jobs-companies-canonical-managed-posts-senior-communications-manager-analyst-relations-paris-4506",
-   "title": "Senior Communications Manager - Analyst Relations",
-   "company": "Canonical_Managed_Posts",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-paris-450640",
-   "score": 33,
+   "id": "https-www-arbeitnow-com-jobs-companies-n8n-enterprise-content-marketing-manager-remote-europe-berlin-444341",
+   "title": "Enterprise Content Marketing Manager (Remote Europe)",
+   "company": "N8N",
+   "location": "Berlin, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/n8n/enterprise-content-marketing-manager-remote-europe-berlin-444341",
+   "score": 34,
    "matched": [
     "positioning",
-    "across markets",
-    "campaign",
-    "go-to-market",
+    "editorial",
+    "narrative",
+    "seo",
+    "aeo",
     "ai",
-    "corporate communications",
+    "thought leadership",
     "agency",
-    "in-house"
+    "b2b",
+    "- attribution"
    ],
    "years": null,
-   "summary": "<h2>Be the voice of Canonical </h2> <p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, an",
-   "first_seen": "2026-11-30",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-canonical-managed-posts-senior-communications-manager-analyst-relations-london-",
-   "title": "Senior Communications Manager - Analyst Relations",
-   "company": "Canonical_Managed_Posts",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-london-408217",
-   "score": 33,
-   "matched": [
-    "positioning",
-    "across markets",
-    "campaign",
-    "go-to-market",
-    "ai",
-    "corporate communications",
-    "agency",
-    "in-house"
-   ],
-   "years": null,
-   "summary": "<h2>Be the voice of Canonical </h2> <p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, an",
-   "first_seen": "2026-11-30",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-nl-jobs-companies-canonical-managed-posts-senior-communications-manager-analyst-relations-amsterdam-",
-   "title": "Senior Communications Manager - Analyst Relations",
-   "company": "Canonical_Managed_Posts",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-amsterdam-129171",
-   "score": 33,
-   "matched": [
-    "positioning",
-    "across markets",
-    "campaign",
-    "go-to-market",
-    "ai",
-    "corporate communications",
-    "agency",
-    "in-house"
-   ],
-   "years": null,
-   "summary": "<h2>Be the voice of Canonical </h2> <p>Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, an",
-   "first_seen": "2026-11-30",
+   "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we\u2019re changing the way people bring systems together and scale ",
+   "first_seen": "2026-12-02",
    "is_new": true
   },
   {
@@ -391,26 +349,48 @@
    "is_new": false
   },
   {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31628289",
-   "title": "Creative Strategist, Editorial",
-   "company": "H & M Hennes & Mauritz GBC AB",
-   "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31628289",
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-ogilvy-creative-director-london-31506",
+   "title": "Creative Director",
+   "company": "Ogilvy",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/creative-director-london-31506",
    "score": 32,
    "matched": [
     "creative direction",
-    "creative strategy",
-    "concept",
-    "editorial",
-    "storytelling",
-    "creative team",
-    "e-commerce",
-    "tiktok"
+    "creative lead",
+    "multi-market",
+    "campaign",
+    "ai",
+    "agency",
+    "fmcg",
+    "instagram"
    ],
    "years": null,
-   "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
-   "first_seen": "2026-10-22",
-   "is_new": false
+   "summary": "<div class=\"content-intro\"><p><strong>About Ogilvy </strong></p> <p>Ogilvy has been creating impact for brands through iconic, culture-changing, value-driving ideas since the company was founded by David Ogilvy more than 75 years ago. It builds on that rich legacy through Borderless Creativity\u2014innovating at the intersection of intelligence, imagination and influence, with experts across advertisin",
+   "first_seen": "2026-12-02",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-ogilvy-uk-creative-director-london-420999",
+   "title": "Creative Director",
+   "company": "Ogilvy UK",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy-uk/creative-director-london-420999",
+   "score": 32,
+   "matched": [
+    "creative direction",
+    "creative lead",
+    "multi-market",
+    "campaign",
+    "ai",
+    "agency",
+    "stakeholder",
+    "fmcg"
+   ],
+   "years": null,
+   "summary": "<p style=\"text-align: center;\"><strong>Creative Director<br><br></strong></p> <p><strong>Department:</strong> Brand Amplification Studio (WPP / Ogilvy) <br><strong>Location:</strong> London / National <br><strong>Contract type:</strong> Permanent <br><strong>Full Time/Part time:</strong> Full Time <br><strong>Reporting into:</strong> Studio Director</p> <p> </p> <p><strong>About Ogilvy:</strong></",
+   "first_seen": "2026-12-02",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -582,26 +562,6 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-creative-director-luxury-presence-1138146",
-   "title": "Creative Director",
-   "company": "Luxury Presence",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
-   "score": 20,
-   "matched": [
-    "seo",
-    "email",
-    "ai",
-    "agency",
-    "in-house",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ Real Trends top 100 agents in the United States, use us to run and grow their business. The Opportunity We build the platfo",
-   "first_seen": "2026-11-30",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
