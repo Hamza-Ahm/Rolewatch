@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02 04:01 UTC",
- "scanned": 4145,
+ "updated": "2026-12-03 08:43 UTC",
+ "scanned": 4089,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -81,30 +81,30 @@
    "is_new": false
   },
   {
-   "id": "https-remoteok-com-remote-jobs-remote-vp-of-brand-and-communications-oscilar-1138205",
-   "title": "VP of Brand and Communications",
-   "company": "Oscilar",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
-   "score": 56,
+   "id": "https-remoteok-com-remote-jobs-remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
+   "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
+   "company": "Pulse iD",
+   "location": "Africa",
+   "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
+   "score": 55,
    "matched": [
-    "brand strategy",
-    "brand voice",
-    "own the brand",
-    "brand guidelines",
-    "creative lead",
-    "narrative",
+    "positioning",
+    "copywriting",
+    "concept",
+    "storytelling",
+    "localize",
+    "conversion",
+    "email",
     "campaign",
-    "launch",
-    "llm",
-    "ai",
+    "go-to-market",
     "thought leadership",
-    "agency"
+    "brief",
+    "b2b"
    ],
-   "years": null,
-   "summary": "About Oscilar Oscilar is building the Agentic Risk Platform\u00e2\u0084\u00a2 for banks and fintechs , reimagining how financial institutions manage fraud, credit risk, compliance and onboarding in the AI era. Our platform brings decisioning, data and AI agents together in one system, so risk teams can make better decisions in real time and automate increasingly complex work. Agent Hub gives them 30+ specialized",
-   "first_seen": "2026-11-28",
-   "is_new": false
+   "years": 8,
+   "summary": "Location: Egypt (supporting GCC and regional markets) Employment: Full-time About Pulse Pulse is a fintech technology company operating across Asia-Pacific and the GCC, helping financial institutions, payment providers, merchants, and digital platforms grow customer engagement, strengthen loyalty, and unlock new revenue opportunities. Our business spans two complementary areas: Encore: Our commerc",
+   "first_seen": "2026-12-03",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-e0230515-9bbe-4fbd-a183-9444bcd8c56f",
@@ -157,6 +157,55 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-11-04",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-airwallex-content-marketing-manager-emea-london-35198",
+   "title": "Content Marketing Manager, EMEA",
+   "company": "Airwallex",
+   "location": "UK - London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/content-marketing-manager-emea-london-35198",
+   "score": 40,
+   "matched": [
+    "positioning",
+    "storytelling",
+    "global brand",
+    "email",
+    "ai",
+    "thought leadership",
+    "brief",
+    "stakeholder",
+    "b2b",
+    "fintech",
+    "tiktok",
+    "- marketo"
+   ],
+   "years": 7,
+   "summary": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global co",
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-neko-health-copy-lead-london-265343",
+   "title": "Copy Lead",
+   "company": "Neko Health",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/copy-lead-london-265343",
+   "score": 39,
+   "matched": [
+    "tone of voice",
+    "copywriting",
+    "copy lead",
+    "narrative",
+    "email",
+    "different markets",
+    "campaign",
+    "launch",
+    "ai"
+   ],
+   "years": null,
+   "summary": "Mission Neko Health is a health technology company that opened its first clinic in Stockholm in 2018, founded by Daniel Ek and Hjalmar Nilsonne. In one hour, our scan combines radiation-free imaging, heart and circulation measurements, and same-visit blood results with time to talk it through with a clinician, so people can act on what matters before symptoms appear. We design and build our own ha",
+   "first_seen": "2026-12-03",
+   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -303,27 +352,26 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-n8n-enterprise-content-marketing-manager-remote-europe-berlin-444341",
-   "title": "Enterprise Content Marketing Manager (Remote Europe)",
-   "company": "N8N",
-   "location": "Berlin, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/n8n/enterprise-content-marketing-manager-remote-europe-berlin-444341",
-   "score": 34,
+   "id": "https-jobicy-com-jobs-158518-marketing-communications-manager-france-eu",
+   "title": "Marketing & Communications Manager, France & EU",
+   "company": "ICEYE",
+   "location": "France",
+   "url": "https://jobicy.com/jobs/158518-marketing-communications-manager-france-eu",
+   "score": 35,
    "matched": [
-    "positioning",
-    "editorial",
-    "narrative",
-    "seo",
-    "aeo",
-    "ai",
+    "campaign management",
+    "localized",
+    "campaign",
+    "corporate communications",
     "thought leadership",
     "agency",
+    "stakeholder",
     "b2b",
-    "- attribution"
+    "8+ years"
    ],
-   "years": null,
-   "summary": "The AI orchestration of your wildest imagination. n8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we\u2019re changing the way people bring systems together and scale ",
-   "first_seen": "2026-12-02",
+   "years": 8,
+   "summary": "Role highlights: Marketing & Communications Manager, France & EU Location: France (remote) Department: Data & Missions Marketing Reports to: Director, Data & Missions Marketing Employment type: Permanent Workplace model: Remote Employment is subject to applicable security screening (incl. SUPO, where required) Why this role matters: Accelerate Missions pipeline growth and brand leadership in Franc",
+   "first_seen": "2026-12-03",
    "is_new": true
   },
   {
@@ -347,50 +395,6 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-11-23",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-ogilvy-creative-director-london-31506",
-   "title": "Creative Director",
-   "company": "Ogilvy",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy/creative-director-london-31506",
-   "score": 32,
-   "matched": [
-    "creative direction",
-    "creative lead",
-    "multi-market",
-    "campaign",
-    "ai",
-    "agency",
-    "fmcg",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><p><strong>About Ogilvy </strong></p> <p>Ogilvy has been creating impact for brands through iconic, culture-changing, value-driving ideas since the company was founded by David Ogilvy more than 75 years ago. It builds on that rich legacy through Borderless Creativity\u2014innovating at the intersection of intelligence, imagination and influence, with experts across advertisin",
-   "first_seen": "2026-12-02",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-ogilvy-uk-creative-director-london-420999",
-   "title": "Creative Director",
-   "company": "Ogilvy UK",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy-uk/creative-director-london-420999",
-   "score": 32,
-   "matched": [
-    "creative direction",
-    "creative lead",
-    "multi-market",
-    "campaign",
-    "ai",
-    "agency",
-    "stakeholder",
-    "fmcg"
-   ],
-   "years": null,
-   "summary": "<p style=\"text-align: center;\"><strong>Creative Director<br><br></strong></p> <p><strong>Department:</strong> Brand Amplification Studio (WPP / Ogilvy) <br><strong>Location:</strong> London / National <br><strong>Contract type:</strong> Permanent <br><strong>Full Time/Part time:</strong> Full Time <br><strong>Reporting into:</strong> Studio Director</p> <p> </p> <p><strong>About Ogilvy:</strong></",
-   "first_seen": "2026-12-02",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -434,6 +438,26 @@
    "summary": "<p><strong>S'more about the team</strong></p> <p>Join the Factor meals brand at a pivotal moment of growth. As one of Canada\u2019s fastest growing and largest ready-to-eat meal brands, Factor is changing the way Canadians think about convenient, nutritious food. We\u2019re looking for an experienced Brand Manager who\u2019s ready to make a meaningful impact. You\u2019ll play a key role in shaping the next chapter of",
    "first_seen": "2026-08-25",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-nl-jobs-companies-interrail-bv-senior-brand-community-manager-utrecht-83880",
+   "title": "Senior Brand Community Manager",
+   "company": "Interrail B.V.",
+   "location": "Utrecht , Utrecht, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/interrail-bv/senior-brand-community-manager-utrecht-83880",
+   "score": 30,
+   "matched": [
+    "positioning",
+    "head of brand",
+    "brand platform",
+    "launch",
+    "brand team",
+    "reddit"
+   ],
+   "years": null,
+   "summary": "Who we are We believe travel can create Citizens of the World. When people cross Europe slowly, by train, they come back more curious, more open and better able to understand people unlike themselves. With colleagues from more than 50 countries, our diversity sparks curiosity, insight and a culture of openness, which is essential to understanding our travellers and one another. Three values connec",
+   "first_seen": "2026-12-03",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -564,6 +588,26 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-oviva-sr-art-director-brand-design-a-berlin-470097",
+   "title": "(Sr.) Art Director Brand Design (a)",
+   "company": "Oviva",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/oviva/sr-art-director-brand-design-a-berlin-470097",
+   "score": 20,
+   "matched": [
+    "concept",
+    "storytelling",
+    "narrative",
+    "ai",
+    "mentor",
+    "stakeholder"
+   ],
+   "years": null,
+   "summary": "Role Overview: The Art Director Brand Design (a) plays a crucial role in evolving and implementing Oviva\u2019s visual identity across all brand touchpoints. This role supports our mission to provide sustainable, personalized, clinically effective care by ensuring our visual communications are clear, emotionally resonant, and accessible. This role is suited for a self driven Brand Designer who thrives ",
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
    "title": "Internal Communications Lead",
    "company": "Lovable Labs Sweden AB",
@@ -622,6 +666,25 @@
    "is_new": false
   },
   {
+   "id": "https-jobicy-com-jobs-158461-product-communications-specialist-2",
+   "title": "Product Communications Specialist",
+   "company": "Binance",
+   "location": "UAE",
+   "url": "https://jobicy.com/jobs/158461-product-communications-specialist-2",
+   "score": 17,
+   "matched": [
+    "storytelling",
+    "campaign",
+    "ai",
+    "fintech",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "Binance is a leading global blockchain ecosystem behind the world\u2019s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to e",
+   "first_seen": "2026-12-03",
+   "is_new": true
+  },
+  {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
    "title": "Communication Lead - CDD",
    "company": "payplug",
@@ -676,6 +739,25 @@
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/38fc40dd-12b9-4ca9-8ba4-925f77673201/Stella_Brawl.png] FROM EXPLOSIVE ACTION TO COZY CASUAL, JOIN US TO MAKE IT ALL LOOK AS GOOD AS IT PLAYS. Supercell makes games for as many people as possible \u2013 games that are played for years and remembered forever. The Creative Studio's job is to make sure the world sees them",
    "first_seen": "2026-10-27",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-matchmatch-ugc-campaign-manager-superapp-berlin-405385",
+   "title": "UGC Campaign Manager (Superapp)",
+   "company": "Matchmatch",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/ugc-campaign-manager-superapp-berlin-405385",
+   "score": 15,
+   "matched": [
+    "campaign",
+    "ai",
+    "briefing",
+    "tiktok",
+    "instagram"
+   ],
+   "years": null,
+   "summary": "About Superapp Superapp lets anyone build native iOS, Android and web apps with AI, ship them to the App Store or a custom domain, and get users with Self Drive, our marketing AI. We are a small, VC-backed team in Berlin, growing fast. The role UGC is our main creative engine for paid growth. Today the founder runs it by hand. You will take it over and turn it into a system: finding creators, brie",
+   "first_seen": "2026-12-03",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31788906",
