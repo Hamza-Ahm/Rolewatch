@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 08:43 UTC",
- "scanned": 4089,
+ "updated": "2026-12-04 15:42 UTC",
+ "scanned": 4068,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -104,7 +104,7 @@
    "years": 8,
    "summary": "Location: Egypt (supporting GCC and regional markets) Employment: Full-time About Pulse Pulse is a fintech technology company operating across Asia-Pacific and the GCC, helping financial institutions, payment providers, merchants, and digital platforms grow customer engagement, strengthen loyalty, and unlock new revenue opportunities. Our business spans two complementary areas: Encore: Our commerc",
    "first_seen": "2026-12-03",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-e0230515-9bbe-4fbd-a183-9444bcd8c56f",
@@ -133,78 +133,28 @@
    "is_new": false
   },
   {
-   "id": "https-jobs-ashbyhq-com-kraken-com-9cdd4c99-0f19-4886-aa13-ca0327cec800",
-   "title": "Sr. Video Creative, Performance - Kraken Consumer",
-   "company": "kraken.com",
-   "location": "United Kingdom",
-   "url": "https://jobs.ashbyhq.com/kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800",
-   "score": 55,
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-jellyfish-senior-creative-london-407108",
+   "title": "Senior Creative",
+   "company": "Jellyfish",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-creative-london-407108",
+   "score": 45,
    "matched": [
+    "brand strategy",
     "copywriting",
-    "creative lead",
     "concept",
-    "multi-market",
-    "across markets",
-    "localize",
-    "blog",
+    "storytelling",
     "email",
     "campaign",
+    "generative ai",
     "ai",
-    "brief",
+    "mentor",
+    "creative team",
     "agency"
    ],
    "years": null,
-   "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
-   "first_seen": "2026-11-04",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-airwallex-content-marketing-manager-emea-london-35198",
-   "title": "Content Marketing Manager, EMEA",
-   "company": "Airwallex",
-   "location": "UK - London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/content-marketing-manager-emea-london-35198",
-   "score": 40,
-   "matched": [
-    "positioning",
-    "storytelling",
-    "global brand",
-    "email",
-    "ai",
-    "thought leadership",
-    "brief",
-    "stakeholder",
-    "b2b",
-    "fintech",
-    "tiktok",
-    "- marketo"
-   ],
-   "years": 7,
-   "summary": "About Airwallex Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own. We started in Melbourne in 2015 to build the infrastructure global co",
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-neko-health-copy-lead-london-265343",
-   "title": "Copy Lead",
-   "company": "Neko Health",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/neko-health/copy-lead-london-265343",
-   "score": 39,
-   "matched": [
-    "tone of voice",
-    "copywriting",
-    "copy lead",
-    "narrative",
-    "email",
-    "different markets",
-    "campaign",
-    "launch",
-    "ai"
-   ],
-   "years": null,
-   "summary": "Mission Neko Health is a health technology company that opened its first clinic in Stockholm in 2018, founded by Daniel Ek and Hjalmar Nilsonne. In one hour, our scan combines radiation-free imaging, heart and circulation measurements, and same-visit blood results with time to talk it through with a clinician, so people can act on what matters before symptoms appear. We design and build our own ha",
-   "first_seen": "2026-12-03",
+   "summary": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and value the unique contributions that each person brings to the table. Jellyfish is a global digital marketing agency; a unique fusion of tech enthusiasts, creative minds, and media and data experts all united to empower our clients along thei",
+   "first_seen": "2026-12-04",
    "is_new": true
   },
   {
@@ -352,29 +302,6 @@
    "is_new": false
   },
   {
-   "id": "https-jobicy-com-jobs-158518-marketing-communications-manager-france-eu",
-   "title": "Marketing & Communications Manager, France & EU",
-   "company": "ICEYE",
-   "location": "France",
-   "url": "https://jobicy.com/jobs/158518-marketing-communications-manager-france-eu",
-   "score": 35,
-   "matched": [
-    "campaign management",
-    "localized",
-    "campaign",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "b2b",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "Role highlights: Marketing & Communications Manager, France & EU Location: France (remote) Department: Data & Missions Marketing Reports to: Director, Data & Missions Marketing Employment type: Permanent Workplace model: Remote Employment is subject to applicable security screening (incl. SUPO, where required) Why this role matters: Accelerate Missions pipeline growth and brand leadership in Franc",
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763910",
    "title": "Manager Creative Optimization temporary assignment",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -440,28 +367,8 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-interrail-bv-senior-brand-community-manager-utrecht-83880",
-   "title": "Senior Brand Community Manager",
-   "company": "Interrail B.V.",
-   "location": "Utrecht , Utrecht, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/interrail-bv/senior-brand-community-manager-utrecht-83880",
-   "score": 30,
-   "matched": [
-    "positioning",
-    "head of brand",
-    "brand platform",
-    "launch",
-    "brand team",
-    "reddit"
-   ],
-   "years": null,
-   "summary": "Who we are We believe travel can create Citizens of the World. When people cross Europe slowly, by train, they come back more curious, more open and better able to understand people unlike themselves. With colleagues from more than 50 countries, our diversity sparks curiosity, insight and a culture of openness, which is essential to understanding our travellers and one another. Three values connec",
-   "first_seen": "2026-12-03",
-   "is_new": true
-  },
-  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
-   "title": "Creative Director",
+   "title": "Brand Design Lead",
    "company": "mollie",
    "location": "Amsterdam",
    "url": "https://jobs.ashbyhq.com/mollie/ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -476,7 +383,7 @@
     "fintech"
    ],
    "years": null,
-   "summary": "Creative Director Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re ",
+   "summary": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re ",
    "first_seen": "2026-11-06",
    "is_new": false
   },
@@ -568,6 +475,27 @@
    "is_new": false
   },
   {
+   "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
+   "title": "Content Writer, Global",
+   "company": "adyen",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8242353",
+   "score": 25,
+   "matched": [
+    "long-form",
+    "storytelling",
+    "seo",
+    "thought leadership",
+    "brief",
+    "b2b",
+    "6+ years"
+   ],
+   "years": 6,
+   "summary": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. </span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment",
+   "first_seen": "2026-12-04",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
    "title": "Content Design Manager",
    "company": "getyourguide",
@@ -586,26 +514,6 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-oviva-sr-art-director-brand-design-a-berlin-470097",
-   "title": "(Sr.) Art Director Brand Design (a)",
-   "company": "Oviva",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/oviva/sr-art-director-brand-design-a-berlin-470097",
-   "score": 20,
-   "matched": [
-    "concept",
-    "storytelling",
-    "narrative",
-    "ai",
-    "mentor",
-    "stakeholder"
-   ],
-   "years": null,
-   "summary": "Role Overview: The Art Director Brand Design (a) plays a crucial role in evolving and implementing Oviva\u2019s visual identity across all brand touchpoints. This role supports our mission to provide sustainable, personalized, clinically effective care by ensuring our visual communications are clear, emotionally resonant, and accessible. This role is suited for a self driven Brand Designer who thrives ",
-   "first_seen": "2026-12-03",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -651,7 +559,7 @@
    "company": "tide",
    "location": "Berlin, Germany",
    "url": "https://job-boards.greenhouse.io/tide/jobs/8006663003",
-   "score": 19,
+   "score": 18,
    "matched": [
     "copywriting",
     "email",
@@ -661,28 +569,9 @@
     "fintech"
    ],
    "years": null,
-   "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related banking services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.</p> <p>Tide is transforming the small business banking",
+   "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.</p> <p>Tide is transforming the small busine",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-jobicy-com-jobs-158461-product-communications-specialist-2",
-   "title": "Product Communications Specialist",
-   "company": "Binance",
-   "location": "UAE",
-   "url": "https://jobicy.com/jobs/158461-product-communications-specialist-2",
-   "score": 17,
-   "matched": [
-    "storytelling",
-    "campaign",
-    "ai",
-    "fintech",
-    "5+ years"
-   ],
-   "years": 5,
-   "summary": "Binance is a leading global blockchain ecosystem behind the world\u2019s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to e",
-   "first_seen": "2026-12-03",
-   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
@@ -739,25 +628,6 @@
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/38fc40dd-12b9-4ca9-8ba4-925f77673201/Stella_Brawl.png] FROM EXPLOSIVE ACTION TO COZY CASUAL, JOIN US TO MAKE IT ALL LOOK AS GOOD AS IT PLAYS. Supercell makes games for as many people as possible \u2013 games that are played for years and remembered forever. The Creative Studio's job is to make sure the world sees them",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-matchmatch-ugc-campaign-manager-superapp-berlin-405385",
-   "title": "UGC Campaign Manager (Superapp)",
-   "company": "Matchmatch",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/ugc-campaign-manager-superapp-berlin-405385",
-   "score": 15,
-   "matched": [
-    "campaign",
-    "ai",
-    "briefing",
-    "tiktok",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "About Superapp Superapp lets anyone build native iOS, Android and web apps with AI, ship them to the App Store or a custom domain, and get users with Self Drive, our marketing AI. We are a small, VC-backed team in Berlin, growing fast. The role UGC is our main creative engine for paid growth. Today the founder runs it by hand. You will take it over and turn it into a system: finding creators, brie",
-   "first_seen": "2026-12-03",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31788906",
