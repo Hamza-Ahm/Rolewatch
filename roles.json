@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 15:42 UTC",
- "scanned": 4068,
+ "updated": "2026-12-05 16:08 UTC",
+ "scanned": 4073,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -81,32 +81,6 @@
    "is_new": false
   },
   {
-   "id": "https-remoteok-com-remote-jobs-remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
-   "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
-   "company": "Pulse iD",
-   "location": "Africa",
-   "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439",
-   "score": 55,
-   "matched": [
-    "positioning",
-    "copywriting",
-    "concept",
-    "storytelling",
-    "localize",
-    "conversion",
-    "email",
-    "campaign",
-    "go-to-market",
-    "thought leadership",
-    "brief",
-    "b2b"
-   ],
-   "years": 8,
-   "summary": "Location: Egypt (supporting GCC and regional markets) Employment: Full-time About Pulse Pulse is a fintech technology company operating across Asia-Pacific and the GCC, helping financial institutions, payment providers, merchants, and digital platforms grow customer engagement, strengthen loyalty, and unlock new revenue opportunities. Our business spans two complementary areas: Encore: Our commerc",
-   "first_seen": "2026-12-03",
-   "is_new": false
-  },
-  {
    "id": "https-jobs-ashbyhq-com-kraken-com-e0230515-9bbe-4fbd-a183-9444bcd8c56f",
    "title": "Creative Strategist & Copywriter - Consumer",
    "company": "kraken.com",
@@ -133,28 +107,55 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-jellyfish-senior-creative-london-407108",
-   "title": "Senior Creative",
-   "company": "Jellyfish",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/jellyfish/senior-creative-london-407108",
+   "id": "https-www-arbeitnow-nl-jobs-companies-pairedrecruiting-senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-",
+   "title": "Senior Marketing Manager (SEO, GEO & Social) for a DTC brand (US-Based/Remote)",
+   "company": "Pairedrecruiting",
+   "location": "Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/pairedrecruiting/senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
+   "score": 48,
+   "matched": [
+    "brand positioning",
+    "positioning",
+    "copywriting",
+    "seo",
+    "geo",
+    "conversion",
+    "email",
+    "launch",
+    "ai",
+    "e-commerce",
+    "tiktok",
+    "instagram"
+   ],
+   "years": 5,
+   "summary": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend . We\u2019re looking for an exceptional marketing operator who wants to work closely with experienced e-commerce entrepreneurs and have a meaningful impact on the growth of the business. This is not a ",
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "New York, US, New York",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
    "score": 45,
    "matched": [
-    "brand strategy",
-    "copywriting",
-    "concept",
-    "storytelling",
-    "email",
-    "campaign",
-    "generative ai",
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
     "ai",
-    "mentor",
-    "creative team",
-    "agency"
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
    ],
-   "years": null,
-   "summary": "At Jellyfish, we believe in the power of diverse perspectives and inclusive collaboration. We welcome individuals who excel in collaborative, varied teams and value the unique contributions that each person brings to the table. Jellyfish is a global digital marketing agency; a unique fusion of tech enthusiasts, creative minds, and media and data experts all united to empower our clients along thei",
-   "first_seen": "2026-12-04",
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-05",
    "is_new": true
   },
   {
@@ -367,6 +368,29 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-duna-remote-content-writer-37635",
+   "title": "Content Writer",
+   "company": "Duna",
+   "location": "Remote (Europe)",
+   "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
+   "score": 30,
+   "matched": [
+    "tone of voice",
+    "brand voice",
+    "long-form",
+    "aeo",
+    "website copy",
+    "prompt",
+    "ai",
+    "brief",
+    "- asks only 3 years"
+   ],
+   "years": 3,
+   "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen",
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -493,7 +517,7 @@
    "years": 6,
    "summary": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. </span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment",
    "first_seen": "2026-12-04",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
@@ -514,6 +538,46 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-hawk-content-manager-munich-379704",
+   "title": "Content Manager",
+   "company": "Hawk",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/hawk/content-manager-munich-379704",
+   "score": 19,
+   "matched": [
+    "long-form",
+    "seo",
+    "geo",
+    "email",
+    "ai",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, w",
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-hawk-content-manager-london-145365",
+   "title": "Content Manager",
+   "company": "Hawk",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawk/content-manager-london-145365",
+   "score": 19,
+   "matched": [
+    "long-form",
+    "seo",
+    "geo",
+    "email",
+    "ai",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, w",
+   "first_seen": "2026-12-05",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -572,6 +636,25 @@
    "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.</p> <p>Tide is transforming the small busine",
    "first_seen": "2026-10-27",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-neobim-gmbh-senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-",
+   "title": "Senior Content Marketing Manager (m/w/d) \u2013 LinkedIn & Video \u2013 100 % Remote",
+   "company": "neoBIM GmbH",
+   "location": "Karlsruhe",
+   "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318",
+   "score": 17,
+   "matched": [
+    "brand book",
+    "seo",
+    "blog",
+    "ai",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "\u00dcber neoBIM neoBIM entwickelt KI-Software f\u00fcr die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundst\u00fcck Geb\u00e4udevarianten mit Wirtschaftlichkeitsrechnung, unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bautr\u00e4ger. PLIERA (pliera.com) ist unsere Produktmarke. Unsere ",
+   "first_seen": "2026-12-05",
+   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
@@ -646,6 +729,25 @@
    "summary": "Vill du kombinera kvalificerad SEO-analys med kvalitativt inneh\u00e5ll som hj\u00e4lper m\u00e4nniskor att fatta b\u00e4ttre beslut? M\u00e4klarOfferter s\u00f6ker en senior och operativ SEO- och inneh\u00e5llsansvarig som vill utveckla v\u00e5r organiska synlighet i Google, Bing och AI-drivna s\u00f6ktj\u00e4nster. Det h\u00e4r \u00e4r en roll f\u00f6r dig som b\u00e5de ser helheten och tycker om att sj\u00e4lv g\u00f6ra jobbet. Du identifierar m\u00f6jligheter, prioriterar insa",
    "first_seen": "2026-11-27",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-plaud-emea-head-of-marketing-london-265736",
+   "title": "EMEA Head of Marketing",
+   "company": "Plaud",
+   "location": "London, United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/plaud/emea-head-of-marketing-london-265736",
+   "score": 15,
+   "matched": [
+    "global brand",
+    "ai",
+    "instagram",
+    "- attribution",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in conversations \u2014 so humans can think better, decide faster, and execute with clarity. P",
+   "first_seen": "2026-12-05",
+   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8288362",
