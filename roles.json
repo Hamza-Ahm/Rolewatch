@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 16:08 UTC",
- "scanned": 4073,
+ "updated": "2026-12-06 16:11 UTC",
+ "scanned": 4068,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -130,6 +130,32 @@
    "years": 5,
    "summary": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend . We\u2019re looking for an exceptional marketing operator who wants to work closely with experienced e-commerce entrepreneurs and have a meaningful impact on the growth of the business. This is not a ",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-yepoda-senior-concept-creative-berlin-306616",
+   "title": "Senior Concept Creative (m/f/d)",
+   "company": "Yepoda",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/yepoda/senior-concept-creative-berlin-306616",
+   "score": 48,
+   "matched": [
+    "own the brand",
+    "concept",
+    "across markets",
+    "launch copy",
+    "conversion",
+    "campaign",
+    "launch",
+    "brand team",
+    "agency",
+    "retail",
+    "beauty",
+    "sustainability"
+   ],
+   "years": 5,
+   "summary": "We\u2019re looking for a creative storyteller to join our Brand Team: someone who comes up with big ideas and knows exactly how to communicate them. About Yepoda Clean K-Beauty Innovation. No compromises. Yepoda is a clean K-Beauty brand that actually proves it works. We make Korean skincare without any of the compromises. Everything is clinically tested, 100% vegan, and formulated above EU standards. ",
+   "first_seen": "2026-12-06",
    "is_new": true
   },
   {
@@ -156,6 +182,31 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-yepoda-campaign-manager-berlin-414782",
+   "title": "Campaign Manager (m/f/d)",
+   "company": "Yepoda",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/yepoda/campaign-manager-berlin-414782",
+   "score": 41,
+   "matched": [
+    "concept",
+    "storytelling",
+    "multi-market",
+    "localize",
+    "campaign",
+    "brief",
+    "retail",
+    "d2c",
+    "beauty",
+    "sustainability",
+    "tiktok"
+   ],
+   "years": null,
+   "summary": "About Yepoda Clean K-Beauty Innovation. No compromises. Our mission is to bring Clean K-Beauty Innovations , from Korea straight to Europe, UK, and the US \u2013 without ever compromising on our values, quality, and sustainability. Our clean, mindfully produced skincare products are made with love in Korea, vegan, cruelty-free, and packed with the best natural and active ingredients. Founded in 2020 by",
+   "first_seen": "2026-12-06",
    "is_new": true
   },
   {
@@ -207,6 +258,31 @@
    "summary": "<h2><strong>The role</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that creative is the single largest performance lever on TikTok. TikTok's algorithm rewards platform-native concepts and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow.</p> <p>This role owns the upstream half of that workflow: turning brand ",
    "first_seen": "2026-10-22",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-quantum-performance-creative-strategist-london-114411",
+   "title": "Performance Creative Strategist",
+   "company": "Quantum",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/performance-creative-strategist-london-114411",
+   "score": 38,
+   "matched": [
+    "creative strategy",
+    "concept",
+    "campaign",
+    "generative ai",
+    "ai",
+    "briefing",
+    "brief",
+    "agency",
+    "in-house",
+    "tiktok",
+    "reddit"
+   ],
+   "years": null,
+   "summary": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in",
+   "first_seen": "2026-12-06",
+   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-7895373",
@@ -388,7 +464,7 @@
    "years": 3,
    "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen",
    "first_seen": "2026-12-05",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -557,27 +633,7 @@
    "years": 5,
    "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, w",
    "first_seen": "2026-12-05",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-hawk-content-manager-london-145365",
-   "title": "Content Manager",
-   "company": "Hawk",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hawk/content-manager-london-145365",
-   "score": 19,
-   "matched": [
-    "long-form",
-    "seo",
-    "geo",
-    "email",
-    "ai",
-    "5+ years"
-   ],
-   "years": 5,
-   "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, w",
-   "first_seen": "2026-12-05",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -618,6 +674,43 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-eventinc-gmbh-product-marketing-brand-manager-mensch-hamburg-278401",
+   "title": "Product Marketing & Brand Manager (Mensch)",
+   "company": "Eventinc GmbH",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/product-marketing-brand-manager-mensch-hamburg-278401",
+   "score": 18,
+   "matched": [
+    "storytelling",
+    "seo",
+    "geo",
+    "go-to-market",
+    "ai",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "Worum gehts? Event Inc stellt sich als AI-First-Plattform f\u00fcr Events, Meetings und Hotels neu auf, und daf\u00fcr braucht es eine klare Stimme. Als Product Marketing & Brand Manager gestaltest du mit, wie wir uns positionieren und wie unsere Marke bei Kunden, Partnern und Investoren wirkt. Du berichtest an unseren CRO und arbeitest eng mit unserem Content-, SEO- & GEO-Manager sowie unserem Data Analyst",
+   "first_seen": "2026-12-06",
+   "is_new": true
+  },
+  {
+   "id": "https-jobicy-com-jobs-167728-founding-head-of-brand",
+   "title": "Founding Head of Brand",
+   "company": "Melotech",
+   "location": "Germany, UK, USA",
+   "url": "https://jobicy.com/jobs/167728-founding-head-of-brand",
+   "score": 18,
+   "matched": [
+    "head of brand",
+    "brand book",
+    "narrative"
+   ],
+   "years": null,
+   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe\u2019s leading VCs: Cherry Ventures, Speedinvest and Global Founders ",
+   "first_seen": "2026-12-06",
+   "is_new": true
+  },
+  {
    "id": "https-job-boards-greenhouse-io-tide-jobs-8006663003",
    "title": "Werkstudent:in (m/w/d) \u2013 UX Copywriting",
    "company": "tide",
@@ -636,25 +729,6 @@
    "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.</p> <p>Tide is transforming the small busine",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-neobim-gmbh-senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-",
-   "title": "Senior Content Marketing Manager (m/w/d) \u2013 LinkedIn & Video \u2013 100 % Remote",
-   "company": "neoBIM GmbH",
-   "location": "Karlsruhe",
-   "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/senior-content-marketing-manager-linkedin-video-100-remote-karlsruhe-232318",
-   "score": 17,
-   "matched": [
-    "brand book",
-    "seo",
-    "blog",
-    "ai",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "\u00dcber neoBIM neoBIM entwickelt KI-Software f\u00fcr die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundst\u00fcck Geb\u00e4udevarianten mit Wirtschaftlichkeitsrechnung, unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bautr\u00e4ger. PLIERA (pliera.com) ist unsere Produktmarke. Unsere ",
-   "first_seen": "2026-12-05",
-   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
@@ -729,25 +803,6 @@
    "summary": "Vill du kombinera kvalificerad SEO-analys med kvalitativt inneh\u00e5ll som hj\u00e4lper m\u00e4nniskor att fatta b\u00e4ttre beslut? M\u00e4klarOfferter s\u00f6ker en senior och operativ SEO- och inneh\u00e5llsansvarig som vill utveckla v\u00e5r organiska synlighet i Google, Bing och AI-drivna s\u00f6ktj\u00e4nster. Det h\u00e4r \u00e4r en roll f\u00f6r dig som b\u00e5de ser helheten och tycker om att sj\u00e4lv g\u00f6ra jobbet. Du identifierar m\u00f6jligheter, prioriterar insa",
    "first_seen": "2026-11-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-plaud-emea-head-of-marketing-london-265736",
-   "title": "EMEA Head of Marketing",
-   "company": "Plaud",
-   "location": "London, United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/plaud/emea-head-of-marketing-london-265736",
-   "score": 15,
-   "matched": [
-    "global brand",
-    "ai",
-    "instagram",
-    "- attribution",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "About Plaud Inc. Plaud is building the real-world AI interface for professionals to amplify intelligence, elevate productivity and performance, loved by over 3,000,000 users worldwide since 2023. With a mission to amplify human intelligence, Plaud captures, structures, and compounds the intelligence generated in conversations \u2014 so humans can think better, decide faster, and execute with clarity. P",
-   "first_seen": "2026-12-05",
-   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8288362",
