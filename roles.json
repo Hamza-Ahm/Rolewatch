@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 16:11 UTC",
- "scanned": 4068,
+ "updated": "2026-12-07 20:32 UTC",
+ "scanned": 4048,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
@@ -133,32 +133,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-yepoda-senior-concept-creative-berlin-306616",
-   "title": "Senior Concept Creative (m/f/d)",
-   "company": "Yepoda",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/yepoda/senior-concept-creative-berlin-306616",
-   "score": 48,
-   "matched": [
-    "own the brand",
-    "concept",
-    "across markets",
-    "launch copy",
-    "conversion",
-    "campaign",
-    "launch",
-    "brand team",
-    "agency",
-    "retail",
-    "beauty",
-    "sustainability"
-   ],
-   "years": 5,
-   "summary": "We\u2019re looking for a creative storyteller to join our Brand Team: someone who comes up with big ideas and knows exactly how to communicate them. About Yepoda Clean K-Beauty Innovation. No compromises. Yepoda is a clean K-Beauty brand that actually proves it works. We make Korean skincare without any of the compromises. Everything is clinically tested, 100% vegan, and formulated above EU standards. ",
-   "first_seen": "2026-12-06",
-   "is_new": true
-  },
-  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -185,28 +159,54 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-yepoda-campaign-manager-berlin-414782",
-   "title": "Campaign Manager (m/f/d)",
-   "company": "Yepoda",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/yepoda/campaign-manager-berlin-414782",
-   "score": 41,
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
    "matched": [
-    "concept",
-    "storytelling",
-    "multi-market",
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
     "localize",
-    "campaign",
-    "brief",
-    "retail",
-    "d2c",
-    "beauty",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
     "sustainability",
-    "tiktok"
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-crytek-global-brand-marketing-director-frankfurt-324040",
+   "title": "Global Brand & Marketing Director",
+   "company": "Crytek",
+   "location": "Frankfurt",
+   "url": "https://www.arbeitnow.com/jobs/companies/crytek/global-brand-marketing-director-frankfurt-324040",
+   "score": 39,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "creative direction",
+    "global brand",
+    "campaign",
+    "launch",
+    "ai",
+    "mentor",
+    "in-house creative",
+    "in-house",
+    "- roas"
    ],
    "years": null,
-   "summary": "About Yepoda Clean K-Beauty Innovation. No compromises. Our mission is to bring Clean K-Beauty Innovations , from Korea straight to Europe, UK, and the US \u2013 without ever compromising on our values, quality, and sustainability. Our clean, mindfully produced skincare products are made with love in Korea, vegan, cruelty-free, and packed with the best natural and active ingredients. Founded in 2020 by",
-   "first_seen": "2026-12-06",
+   "summary": "As Global Brand & Marketing Director you will lead Crytek\u2019s global marketing function across brand, creative, performance, and lifecycle, reporting to the Chief Publishing Officer. You will own how Hunt: Showdown 1896 and unannounced projects are positioned, launched, and grown in market. You will lead the marketing team and build the creative engine and operating model that drive how Crytek\u2019s gam",
+   "first_seen": "2026-12-07",
    "is_new": true
   },
   {
@@ -258,31 +258,6 @@
    "summary": "<h2><strong>The role</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that creative is the single largest performance lever on TikTok. TikTok's algorithm rewards platform-native concepts and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow.</p> <p>This role owns the upstream half of that workflow: turning brand ",
    "first_seen": "2026-10-22",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-quantum-performance-creative-strategist-london-114411",
-   "title": "Performance Creative Strategist",
-   "company": "Quantum",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/performance-creative-strategist-london-114411",
-   "score": 38,
-   "matched": [
-    "creative strategy",
-    "concept",
-    "campaign",
-    "generative ai",
-    "ai",
-    "briefing",
-    "brief",
-    "agency",
-    "in-house",
-    "tiktok",
-    "reddit"
-   ],
-   "years": null,
-   "summary": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in",
-   "first_seen": "2026-12-06",
-   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-7895373",
@@ -422,32 +397,10 @@
    "is_new": false
   },
   {
-   "id": "https-careers-hellofresh-com-global-en-job-8135970-gh_jid-8135970",
-   "title": "Manager, Brand Strategy (Factor)",
-   "company": "hellofresh",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://careers.hellofresh.com/global/en/job/8135970?gh_jid=8135970",
-   "score": 31,
-   "matched": [
-    "positioning",
-    "brand strategy",
-    "campaign",
-    "ai",
-    "agency",
-    "retail",
-    "food",
-    "7+ years"
-   ],
-   "years": 7,
-   "summary": "<p><strong>S'more about the team</strong></p> <p>Join the Factor meals brand at a pivotal moment of growth. As one of Canada\u2019s fastest growing and largest ready-to-eat meal brands, Factor is changing the way Canadians think about convenient, nutritious food. We\u2019re looking for an experienced Brand Manager who\u2019s ready to make a meaningful impact. You\u2019ll play a key role in shaping the next chapter of",
-   "first_seen": "2026-08-25",
-   "is_new": false
-  },
-  {
    "id": "https-www-arbeitnow-nl-jobs-companies-duna-remote-content-writer-37635",
    "title": "Content Writer",
    "company": "Duna",
-   "location": "Remote (Europe)",
+   "location": "Remote",
    "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
    "score": 30,
    "matched": [
@@ -506,30 +459,6 @@
    "years": null,
    "summary": "Job Description WHAT YOU\u2019LL DO As an Art Director, Beauty, you\u2019ll be responsible for shaping inspiring and commercially relevant beauty content across Editorial, Category Inspiration, and Lookbook productions. Combining strong creative vision with deep beauty expertise, you\u2019ll lead concept development from idea through execution, ensuring every asset reflects the brand\u2019s visual identity and resona",
    "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "id": "https-careers-hellofresh-com-global-en-job-8325146-gh_jid-8325146",
-   "title": "Senior Associate, Social & Brand Marketing (The Pets Table)",
-   "company": "hellofresh",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://careers.hellofresh.com/global/en/job/8325146?gh_jid=8325146",
-   "score": 27,
-   "matched": [
-    "brand voice",
-    "creative strategy",
-    "long-form",
-    "blog",
-    "ai",
-    "briefing",
-    "food",
-    "tiktok",
-    "instagram",
-    "- asks only 2 years"
-   ],
-   "years": 2,
-   "summary": "<p><strong>S'more about the team</strong></p> <p>We are looking for a Social &amp; Brand Marketing Senior Associate to bring The Pets Table to life across social, content, creators, and customers. Reporting to the Brand Marketing Manager, you\u2019ll run day-to-day organic social, create content, and own our blog. You\u2019ll also work cross functionally to help grow our influencer program and work with our",
-   "first_seen": "2026-10-29",
    "is_new": false
   },
   {
@@ -616,26 +545,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-hawk-content-manager-munich-379704",
-   "title": "Content Manager",
-   "company": "Hawk",
-   "location": "Munich",
-   "url": "https://www.arbeitnow.com/jobs/companies/hawk/content-manager-munich-379704",
-   "score": 19,
-   "matched": [
-    "long-form",
-    "seo",
-    "geo",
-    "email",
-    "ai",
-    "5+ years"
-   ],
-   "years": 5,
-   "summary": "About Us Hawk is the leading provider of AI-supported anti-money laundering and fraud detection technology. Banks and payment providers globally are using Hawk\u2019s powerful combination of traditional rules and explainable AI to improve the effectiveness of their AML compliance and fraud prevention by identifying more crime while maximizing efficiency by reducing false positives. With our solution, w",
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
    "title": "Internal Communications Lead",
    "company": "Lovable Labs Sweden AB",
@@ -672,43 +581,6 @@
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-eventinc-gmbh-product-marketing-brand-manager-mensch-hamburg-278401",
-   "title": "Product Marketing & Brand Manager (Mensch)",
-   "company": "Eventinc GmbH",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/product-marketing-brand-manager-mensch-hamburg-278401",
-   "score": 18,
-   "matched": [
-    "storytelling",
-    "seo",
-    "geo",
-    "go-to-market",
-    "ai",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "Worum gehts? Event Inc stellt sich als AI-First-Plattform f\u00fcr Events, Meetings und Hotels neu auf, und daf\u00fcr braucht es eine klare Stimme. Als Product Marketing & Brand Manager gestaltest du mit, wie wir uns positionieren und wie unsere Marke bei Kunden, Partnern und Investoren wirkt. Du berichtest an unseren CRO und arbeitest eng mit unserem Content-, SEO- & GEO-Manager sowie unserem Data Analyst",
-   "first_seen": "2026-12-06",
-   "is_new": true
-  },
-  {
-   "id": "https-jobicy-com-jobs-167728-founding-head-of-brand",
-   "title": "Founding Head of Brand",
-   "company": "Melotech",
-   "location": "Germany, UK, USA",
-   "url": "https://jobicy.com/jobs/167728-founding-head-of-brand",
-   "score": 18,
-   "matched": [
-    "head of brand",
-    "brand book",
-    "narrative"
-   ],
-   "years": null,
-   "summary": "Who we are Melotech is revolutionizing media and entertainment. We create art through technology for humans to enjoy. In just 24 months, our work has been heard, watched and loved for over 4 billion minutes worldwide. Founded by entrepreneur and investor Soheil Mirpour, Melotech has raised more than $16M from Drive Capital and Europe\u2019s leading VCs: Cherry Ventures, Speedinvest and Global Founders ",
-   "first_seen": "2026-12-06",
-   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-tide-jobs-8006663003",
@@ -750,11 +622,11 @@
    "is_new": false
   },
   {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31781937",
-   "title": "Copywriter",
+   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31823216",
+   "title": "Kreativ Copywriter",
    "company": "Tallink Silja AB",
    "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31781937",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31823216",
    "score": 16,
    "matched": [
     "copywriting",
@@ -764,8 +636,8 @@
    ],
    "years": null,
    "summary": "Copywriter till ett av \u00d6stersj\u00f6ns starkaste varum\u00e4rken Tallink Silja Line erbjuder minnesv\u00e4rda resor \u00f6ver \u00d6stersj\u00f6n. Nu s\u00f6ker vi en Copywriter till v\u00e5rt marknadsteam i Stockholm som vill st\u00e4rka v\u00e5rt varum\u00e4rke genom kreativ och inspirerande kommunikation som v\u00e4cker reslust. Du har ett starkt spr\u00e5kligt hantverk och en f\u00f6rm\u00e5ga att skapa kommunikation som engagerar, inspirerar och driver handling hos ",
-   "first_seen": "2026-11-26",
-   "is_new": false
+   "first_seen": "2026-12-07",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-supercell-a91f0f17-3e71-4767-a448-94bd86dbb525",
