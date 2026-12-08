@@ -1,59 +1,7 @@
 {
- "updated": "2026-12-07 20:32 UTC",
- "scanned": 4048,
+ "updated": "2026-12-08 19:21 UTC",
+ "scanned": 4051,
  "roles": [
-  {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31753064",
-   "title": "Mips - Global Brand Lead",
-   "company": "Infinity Human Resources Sweden AB",
-   "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31753064",
-   "score": 68,
-   "matched": [
-    "positioning",
-    "brand strategy",
-    "head of brand",
-    "own the brand",
-    "brand platform",
-    "brand guidelines",
-    "narrative",
-    "global brand",
-    "across markets",
-    "campaign",
-    "go-to-market",
-    "launch"
-   ],
-   "years": 7,
-   "summary": "Mips gives you the confidence to follow your passion. Whether you are training for fitness, riding to work, heading out on the mountain or playing team sports, our mission is leading the world to safer helmets. Mips specializes in helmet-based safety and is a world-leader in this area. Based on an ingredient brand business-model, Mips\u2019 safety system is sold to the global helmet industry. The techn",
-   "first_seen": "2026-11-19",
-   "is_new": false
-  },
-  {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31681204",
-   "title": "Mips - Global Brand Lead",
-   "company": "Infinity Human Resources Sweden AB",
-   "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31681204",
-   "score": 68,
-   "matched": [
-    "positioning",
-    "brand strategy",
-    "head of brand",
-    "own the brand",
-    "brand platform",
-    "brand guidelines",
-    "narrative",
-    "global brand",
-    "across markets",
-    "campaign",
-    "go-to-market",
-    "launch"
-   ],
-   "years": 7,
-   "summary": ". Mips gives you the confidence to follow your passion. Whether you are training for fitness, riding to work, heading out on the mountain or playing team sports, our mission is leading the world to safer helmets. Mips specializes in helmet-based safety and is a world-leader in this area. Based on an ingredient brand business-model, Mips\u2019 safety system is sold to the global helmet industry. The tec",
-   "first_seen": "2026-11-04",
-   "is_new": false
-  },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
    "title": "Senior Copywriter",
@@ -107,29 +55,29 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-pairedrecruiting-senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-",
-   "title": "Senior Marketing Manager (SEO, GEO & Social) for a DTC brand (US-Based/Remote)",
-   "company": "Pairedrecruiting",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/pairedrecruiting/senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
-   "score": 48,
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
    "matched": [
-    "brand positioning",
+    "sponsorship or relocation",
     "positioning",
-    "copywriting",
-    "seo",
-    "geo",
-    "conversion",
-    "email",
-    "launch",
+    "editorial",
+    "narrative",
+    "localize",
     "ai",
-    "e-commerce",
-    "tiktok",
-    "instagram"
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
    ],
-   "years": 5,
-   "summary": "We are a high-growth e-commerce company, with deep experience building and scaling successful DTC brands. Our team operates in a high-performance environment, with approximately $1M per month in ad spend . We\u2019re looking for an exceptional marketing operator who wants to work closely with experienced e-commerce entrepreneurs and have a meaningful impact on the growth of the business. This is not a ",
-   "first_seen": "2026-12-05",
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -159,54 +107,28 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
+   "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
+   "title": "Sr. Copywriter - Kraken Pro",
+   "company": "kraken.com",
+   "location": "Europe",
+   "url": "https://jobs.ashbyhq.com/kraken.com/6064492d-3fe8-449a-8013-fb196853409c",
+   "score": 42,
    "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-crytek-global-brand-marketing-director-frankfurt-324040",
-   "title": "Global Brand & Marketing Director",
-   "company": "Crytek",
-   "location": "Frankfurt",
-   "url": "https://www.arbeitnow.com/jobs/companies/crytek/global-brand-marketing-director-frankfurt-324040",
-   "score": 39,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "creative direction",
-    "global brand",
+    "copywriting",
+    "copywriter",
+    "concept",
+    "script",
+    "blog",
+    "ad copy",
+    "email",
     "campaign",
     "launch",
     "ai",
-    "mentor",
-    "in-house creative",
-    "in-house",
-    "- roas"
+    "brief"
    ],
    "years": null,
-   "summary": "As Global Brand & Marketing Director you will lead Crytek\u2019s global marketing function across brand, creative, performance, and lifecycle, reporting to the Chief Publishing Officer. You will own how Hunt: Showdown 1896 and unannounced projects are positioned, launched, and grown in market. You will lead the marketing team and build the creative engine and operating model that drive how Crytek\u2019s gam",
-   "first_seen": "2026-12-07",
+   "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
+   "first_seen": "2026-12-08",
    "is_new": true
   },
   {
@@ -397,27 +319,25 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-duna-remote-content-writer-37635",
-   "title": "Content Writer",
-   "company": "Duna",
-   "location": "Remote",
-   "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-liganova-mash-ltd-creative-director-london-256259",
+   "title": "Creative Director",
+   "company": "Liganova Mash Ltd.",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/liganova-mash-ltd/creative-director-london-256259",
    "score": 30,
    "matched": [
-    "tone of voice",
-    "brand voice",
-    "long-form",
-    "aeo",
-    "website copy",
-    "prompt",
-    "ai",
-    "brief",
-    "- asks only 3 years"
+    "creative direction",
+    "concept",
+    "storytelling",
+    "integrated campaign",
+    "campaign",
+    "creative team",
+    "agency"
    ],
-   "years": 3,
-   "summary": "At Duna, we see the company as the second product we're building and are continually working to create a transparent, ambitious culture. We want this to be the place where you do your best work. Our mission is to redefine identity for the global economy. We're backed by world-class investors including CapitalG and Index Ventures, as well as founders and executives from companies like Stripe, Adyen",
-   "first_seen": "2026-12-05",
-   "is_new": false
+   "years": null,
+   "summary": "JOIN US We\u2019re looking for a dynamic Creative Director to lead campaign and always-on social creative for a globally renowned automotive brand. You will be joining the Creative team and report to the Executive Creative Director. You\u2019ll shape big ideas, steer integrated campaign thinking, and ensure every piece of work is built for social-first channels from concept through to delivery. You\u2019ll be a ",
+   "first_seen": "2026-12-08",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -460,6 +380,29 @@
    "summary": "Job Description WHAT YOU\u2019LL DO As an Art Director, Beauty, you\u2019ll be responsible for shaping inspiring and commercially relevant beauty content across Editorial, Category Inspiration, and Lookbook productions. Combining strong creative vision with deep beauty expertise, you\u2019ll lead concept development from idea through execution, ensuring every asset reflects the brand\u2019s visual identity and resona",
    "first_seen": "2026-11-20",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-softr-head-of-marketing-marketing-leader-berlin-285425",
+   "title": "Head of Marketing (Marketing Leader)",
+   "company": "Softr",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/softr/head-of-marketing-marketing-leader-berlin-285425",
+   "score": 28,
+   "matched": [
+    "positioning",
+    "narrative",
+    "seo",
+    "aeo",
+    "conversion",
+    "go-to-market",
+    "ai",
+    "b2b",
+    "- attribution"
+   ],
+   "years": null,
+   "summary": "Who we are Softr.io is the AI platform for building the secure business apps your company runs on, from internal tools to client portals. If you're interested in being on the cutting edge of technology and advancing your career at a fast-growing, lean, impact-driven company, then read on\u2026 We launched Softr in 2020 with a single vision: to give 1 billion business users the ability to build the tool",
+   "first_seen": "2026-12-08",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-getyourguide-4b62a845-f76f-4af0-8618-927b874c2464",
@@ -543,6 +486,25 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-nl-jobs-companies-cyclomedia-technology-senior-internal-communications-specialist-zaltbommel-424148",
+   "title": "(Senior) Internal Communications Specialist (d/f/m)",
+   "company": "Cyclomedia Technology",
+   "location": "Zaltbommel, Gelderland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/cyclomedia-technology/senior-internal-communications-specialist-zaltbommel-424148",
+   "score": 19,
+   "matched": [
+    "storytelling",
+    "ai",
+    "internal communications",
+    "sustainability",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "About Cyclomedia Cyclomedia excels at capturing real-world imagery and transforming it into highly accurate, valuable insights. Our mission is to digitise the outside world at scale, with high accuracy in 2D and 3D. Our large-scale geospatial data collection, visualisation and analysis enable sectors such as government, telecoms, utilities and transportation to assess and plan work in outdoor spac",
+   "first_seen": "2026-12-08",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -637,7 +599,7 @@
    "years": null,
    "summary": "Copywriter till ett av \u00d6stersj\u00f6ns starkaste varum\u00e4rken Tallink Silja Line erbjuder minnesv\u00e4rda resor \u00f6ver \u00d6stersj\u00f6n. Nu s\u00f6ker vi en Copywriter till v\u00e5rt marknadsteam i Stockholm som vill st\u00e4rka v\u00e5rt varum\u00e4rke genom kreativ och inspirerande kommunikation som v\u00e4cker reslust. Du har ett starkt spr\u00e5kligt hantverk och en f\u00f6rm\u00e5ga att skapa kommunikation som engagerar, inspirerar och driver handling hos ",
    "first_seen": "2026-12-07",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-supercell-a91f0f17-3e71-4767-a448-94bd86dbb525",
