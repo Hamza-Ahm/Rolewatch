@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08 19:21 UTC",
- "scanned": 4051,
+ "updated": "2026-12-09 22:07 UTC",
+ "scanned": 3961,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -129,7 +129,7 @@
    "years": null,
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -319,27 +319,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-liganova-mash-ltd-creative-director-london-256259",
-   "title": "Creative Director",
-   "company": "Liganova Mash Ltd.",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/liganova-mash-ltd/creative-director-london-256259",
-   "score": 30,
-   "matched": [
-    "creative direction",
-    "concept",
-    "storytelling",
-    "integrated campaign",
-    "campaign",
-    "creative team",
-    "agency"
-   ],
-   "years": null,
-   "summary": "JOIN US We\u2019re looking for a dynamic Creative Director to lead campaign and always-on social creative for a globally renowned automotive brand. You will be joining the Creative team and report to the Executive Creative Director. You\u2019ll shape big ideas, steer integrated campaign thinking, and ensure every piece of work is built for social-first channels from concept through to delivery. You\u2019ll be a ",
-   "first_seen": "2026-12-08",
-   "is_new": true
-  },
-  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -382,48 +361,25 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-softr-head-of-marketing-marketing-leader-berlin-285425",
-   "title": "Head of Marketing (Marketing Leader)",
-   "company": "Softr",
+   "id": "https-www-arbeitnow-com-jobs-companies-mmaah-berlin-gmbh-head-of-marketing-berlin-134348",
+   "title": "Head of Marketing (w/m/d)",
+   "company": "Mmaah Berlin GmbH",
    "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/softr/head-of-marketing-marketing-leader-berlin-285425",
+   "url": "https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/head-of-marketing-berlin-134348",
    "score": 28,
    "matched": [
+    "brand positioning",
     "positioning",
-    "narrative",
-    "seo",
-    "aeo",
-    "conversion",
-    "go-to-market",
-    "ai",
-    "b2b",
-    "- attribution"
+    "campaign",
+    "launch",
+    "retail",
+    "fmcg",
+    "food"
    ],
    "years": null,
-   "summary": "Who we are Softr.io is the AI platform for building the secure business apps your company runs on, from internal tools to client portals. If you're interested in being on the cutting edge of technology and advancing your career at a fast-growing, lean, impact-driven company, then read on\u2026 We launched Softr in 2020 with a single vision: to give 1 billion business users the ability to build the tool",
-   "first_seen": "2026-12-08",
+   "summary": "Location: Berlin, On-Site About Mmaah Mmaah is Germany's leading Korean fast food brand, and we're just getting started. We're building the next generation of fast food by combining authentic Korean flavours with operational excellence and smart technology. From 20+ locations today, we're scaling to 100+ across Europe in the next 5 years. If you want to shape one of the most exciting food brands i",
+   "first_seen": "2026-12-09",
    "is_new": true
-  },
-  {
-   "id": "https-jobs-ashbyhq-com-getyourguide-4b62a845-f76f-4af0-8618-927b874c2464",
-   "title": "Senior Communications Manager",
-   "company": "getyourguide",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/GetYourGuide/4b62a845-f76f-4af0-8618-927b874c2464",
-   "score": 26,
-   "matched": [
-    "positioning",
-    "editorial",
-    "storytelling",
-    "ai",
-    "agency",
-    "stakeholder",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
-   "first_seen": "2026-11-11",
-   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31741372",
@@ -504,7 +460,7 @@
    "years": 5,
    "summary": "About Cyclomedia Cyclomedia excels at capturing real-world imagery and transforming it into highly accurate, valuable insights. Our mission is to digitise the outside world at scale, with high accuracy in 2D and 3D. Our large-scale geospatial data collection, visualisation and analysis enable sectors such as government, telecoms, utilities and transportation to assess and plan work in outdoor spac",
    "first_seen": "2026-12-08",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
