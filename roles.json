@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 22:07 UTC",
- "scanned": 3961,
+ "updated": "2026-12-10 23:46 UTC",
+ "scanned": 3962,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,32 +55,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -104,6 +78,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -298,6 +298,29 @@
    "is_new": false
   },
   {
+   "id": "https-jobicy-com-jobs-168351-brand-growth-director",
+   "title": "Brand Growth Director",
+   "company": "Archive",
+   "location": "USA",
+   "url": "https://jobicy.com/jobs/168351-brand-growth-director",
+   "score": 31,
+   "matched": [
+    "brand strategy",
+    "email",
+    "go-to-market",
+    "launch",
+    "internal communications",
+    "agency",
+    "retail",
+    "b2b",
+    "e-commerce"
+   ],
+   "years": null,
+   "summary": "At Archive , we believe great products should live many lives. We build the technology that powers branded resale for some of the world\u2019s most loved brands, including lululemon, The North Face, New Balance, Dr. Martens, Peloton and 50+ others. Our platform makes it easy for brands to keep products in circulation and for customers to shop secondhand with confidence. The secondhand market is growing",
+   "first_seen": "2026-12-10",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
    "title": "Creative Strategist, Campaign",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -361,24 +384,25 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-mmaah-berlin-gmbh-head-of-marketing-berlin-134348",
-   "title": "Head of Marketing (w/m/d)",
-   "company": "Mmaah Berlin GmbH",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/mmaah-berlin-gmbh/head-of-marketing-berlin-134348",
-   "score": 28,
+   "id": "https-remoteok-com-remote-jobs-remote-seo-content-manager-contract-healthy-gamer-1138818",
+   "title": "SEO Content Manager (Contract)",
+   "company": "Healthy Gamer",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
+   "score": 26,
    "matched": [
-    "brand positioning",
-    "positioning",
-    "campaign",
-    "launch",
-    "retail",
-    "fmcg",
-    "food"
+    "seo",
+    "geo",
+    "aeo",
+    "blog",
+    "email",
+    "cms",
+    "ai",
+    "agency"
    ],
    "years": null,
-   "summary": "Location: Berlin, On-Site About Mmaah Mmaah is Germany's leading Korean fast food brand, and we're just getting started. We're building the next generation of fast food by combining authentic Korean flavours with operational excellence and smart technology. From 20+ locations today, we're scaling to 100+ across Europe in the next 5 years. If you want to shape one of the most exciting food brands i",
-   "first_seen": "2026-12-09",
+   "summary": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 ",
+   "first_seen": "2026-12-10",
    "is_new": true
   },
   {
@@ -401,6 +425,28 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-11-17",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-rematiq-gmbh-content-marketing-manager-berlin-266223",
+   "title": "Content Marketing Manager",
+   "company": "Rematiq Gmbh",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/rematiq-gmbh/content-marketing-manager-berlin-266223",
+   "score": 25,
+   "matched": [
+    "long-form",
+    "seo",
+    "aeo",
+    "email",
+    "ai",
+    "brief",
+    "agency",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "About REMATIQ REMATIQ is building the AI-native platform for product compliance in life sciences. We help R&D, Quality and Regulatory teams become and stay compliant, so safe medical innovation reaches patients faster. Leading medtech and pharma companies, including Siemens Healthineers, B. Braun and Novartis, already work with us, and we've just raised our Series A. About the role You'll be the f",
+   "first_seen": "2026-12-10",
+   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
@@ -501,24 +547,22 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-tide-jobs-8006663003",
-   "title": "Werkstudent:in (m/w/d) \u2013 UX Copywriting",
-   "company": "tide",
-   "location": "Berlin, Germany",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8006663003",
-   "score": 18,
+   "id": "https-www-arbeitnow-com-jobs-companies-nachfolgeinitiative-deutschland-senior-marketing-manager-brand-content-strategy-b",
+   "title": "Senior Marketing Manager \u2013 Brand & Content Strategy (m/w/d)",
+   "company": "Nachfolgeinitiative Deutschland",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/nachfolgeinitiative-deutschland/senior-marketing-manager-brand-content-strategy-berlin-213075",
+   "score": 17,
    "matched": [
-    "copywriting",
-    "email",
-    "go-to-market",
-    "launch",
-    "ai",
-    "fintech"
+    "brand strategy",
+    "seo",
+    "geo",
+    "b2b"
    ],
    "years": null,
-   "summary": "<div class=\"content-intro\"><h3><strong>A</strong><strong>BOUT TIDE</strong></h3> <p>At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.</p> <p>Tide is transforming the small busine",
-   "first_seen": "2026-10-27",
-   "is_new": false
+   "summary": "Hinter jedem mittelst\u00e4ndischen Unternehmen stehen Menschen, Arbeitspl\u00e4tze, wertvolles Wissen und oftmals ein Lebenswerk. Doch wenn es um dessen Fortf\u00fchrung geht, treffen Unternehmer:innen und potenzielle Nachfolger:innen auf fragmentierte Informationsangebote, komplexe Prozesse und ungenutzte M\u00f6glichkeiten. Wir werden das \u00e4ndern. Mit unserer \u00f6ffentlich gef\u00f6rderten, bundesweiten Nachfolgeinitiative",
+   "first_seen": "2026-12-10",
+   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
