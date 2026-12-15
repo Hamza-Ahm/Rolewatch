@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 22:39 UTC",
- "scanned": 3942,
+ "updated": "2026-12-15 03:15 UTC",
+ "scanned": 3896,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,6 +55,32 @@
    "is_new": false
   },
   {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "New York, US, New York",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -81,30 +107,30 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "New York, US, New York",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
-   "score": 45,
+   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31849271",
+   "title": "Senior Copywriter",
+   "company": "Legora AB",
+   "location": "Stockholm, Stockholms l\u00e4n",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31849271",
+   "score": 44,
    "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
+    "tone of voice",
+    "copywriter",
+    "concept",
+    "long-form",
+    "film",
+    "campaign",
+    "launch",
     "ai",
-    "corporate communications",
-    "thought leadership",
+    "creative team",
+    "brief",
     "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
+    "in-house"
    ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-05",
-   "is_new": false
+   "years": null,
+   "summary": "The role Legal work is changing, and the way Legora shows up in the world has to keep pace. As Senior Copywriter, you'll shape how lawyers, law firms and in-house legal teams understand and feel about Legora, from the campaign line on a billboard to the words inside the product. You'll take a complex, technical subject and make it feel human, credible and worth caring about. You'll work in our glo",
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-copywriter-gravity-global-1138856",
@@ -203,31 +229,6 @@
    "years": null,
    "summary": "<h2><strong>The role</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that creative is the single largest performance lever on TikTok. TikTok's algorithm rewards platform-native concepts and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow.</p> <p>This role owns the upstream half of that workflow: turning brand ",
    "first_seen": "2026-10-22",
-   "is_new": false
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-senior-creative-director-vonage-1138857",
-   "title": "Senior Creative Director",
-   "company": "Vonage",
-   "location": "Europe",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-creative-director-vonage-1138857",
-   "score": 38,
-   "matched": [
-    "creative direction",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "in-house creative",
-    "briefing",
-    "agency",
-    "in-house",
-    "stakeholder",
-    "b2b",
-    "10+ years"
-   ],
-   "years": 10,
-   "summary": "Join Vonage and help us innovate cloud communications for businesses worldwide! Why this role matters: Vonage is looking for a Senior Director , Creative to turn the brand vision into high-quality creative work at scale. You\u00e2\u0080\u0099ll lead a distributed, multidisciplinary in-house studio and build the processes, tools, and AI-enabled systems that help teams across Vonage create effective, on-brand cont",
-   "first_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -347,6 +348,29 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-vmlenterprisesolutions-senior-content-designer-uk-london-230294",
+   "title": "Senior Content Designer UK",
+   "company": "Vmlenterprisesolutions",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/senior-content-designer-uk-london-230294",
+   "score": 33,
+   "matched": [
+    "concept",
+    "editorial",
+    "storytelling",
+    "narrative",
+    "conversion",
+    "campaign",
+    "launch",
+    "ai",
+    "e-commerce"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4> <p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platform",
+   "first_seen": "2026-12-15",
+   "is_new": true
+  },
+  {
    "id": "https-www-arbeitnow-co-uk-jobs-companies-wundermanthompson-senior-content-designer-uk-london-55453",
    "title": "Senior Content Designer UK",
    "company": "Wundermanthompson",
@@ -367,7 +391,7 @@
    "years": null,
    "summary": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a <strong>Human First</strong> philosophy, VML is known for its innovative work for brands and consistently ranks among the world\u2019s leading creative companies, including the WARC",
    "first_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -389,6 +413,27 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences.. Tog",
    "first_seen": "2026-11-23",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-attio-communications-lead-london-358139",
+   "title": "Communications Lead",
+   "company": "Attio",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/communications-lead-london-358139",
+   "score": 30,
+   "matched": [
+    "positioning",
+    "editorial",
+    "storytelling",
+    "narrative",
+    "go-to-market",
+    "ai",
+    "internal communications"
+   ],
+   "years": null,
+   "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of the world's best investors: GV (Google Ventures), Redpoint, Balderton, Point Nine, and 01A. We hire builders who thrive on complex technical c",
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -518,27 +563,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-whalarinc-director-creative-strategy-london-449936",
-   "title": "Director, Creative Strategy",
-   "company": "whalarinc",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/whalarinc/director-creative-strategy-london-449936",
-   "score": 25,
-   "matched": [
-    "creative strategy",
-    "multi-market",
-    "thought leadership",
-    "brief",
-    "agency",
-    "- social commerce",
-    "9+ years"
-   ],
-   "years": 9,
-   "summary": "<p><strong>Job Title:</strong> Director, Creative Strategy</p> <p><strong>Work Location: </strong>Farringdon, London</p> <p><strong>Start Date</strong>: February 2027</p> <h2> </h2> <p>Whalar, part of Accenture Song is the leading, most awarded Creator and Social agency. We transform brands into cultural drivers by unlocking the full creative power of Creators.<br><br>We go beyond the conventional",
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "https-www-arbeitnow-nl-jobs-companies-eye-security-social-media-and-communication-executive-amsterdam-238358",
    "title": "Social Media and Communication Executive (m/f/x)",
    "company": "Eye Security",
@@ -579,6 +603,26 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-indg-remote-senior-creative-project-manager-amsterdam-371582",
+   "title": "Senior Creative Project Manager",
+   "company": "INDG",
+   "location": "Remote job",
+   "url": "https://www.arbeitnow.nl/jobs/companies/indg/remote-senior-creative-project-manager-amsterdam-371582",
+   "score": 20,
+   "matched": [
+    "cms",
+    "launch",
+    "ai",
+    "brief",
+    "agency",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "INDG builds the systems behind large-scale visual content production. We turn physical products into digital twins, CGI content, interactive experiences, and automated product visuals for global brands that need quality, consistency, and scale. As Senior Project Manager , you own the delivery rhythm for complex client programs where design, 3D production, development, review cycles, vendors, and b",
+   "first_seen": "2026-12-15",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
    "title": "Internal Communications Lead",
    "company": "Lovable Labs Sweden AB",
@@ -615,6 +659,26 @@
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-oyster-bay-venture-capital-marketing-communications-manager-hamburg-143555",
+   "title": "Marketing & Communications Manager (m/f/d)",
+   "company": "Oyster Bay Venture Capital",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/oyster-bay-venture-capital/marketing-communications-manager-hamburg-143555",
+   "score": 19,
+   "matched": [
+    "editorial",
+    "ai",
+    "b2b",
+    "food",
+    "sustainability",
+    "4+ years"
+   ],
+   "years": 4,
+   "summary": "Our core belief is that the global food system needs to be rethought and transformed in the next decade, and our job is to back the most daring founders building towards that future. Oyster Bay is a European Food- & AgTech early-stage fund, investing from Seed to Series A across the entire food value chain: from autonomous robots, biotech and crop genetics, to tomorrow's favourite consumer brands.",
+   "first_seen": "2026-12-15",
+   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
