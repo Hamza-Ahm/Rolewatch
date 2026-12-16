@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 02:50 UTC",
- "scanned": 3915,
+ "updated": "2026-12-16 17:48 UTC",
+ "scanned": 3900,
  "roles": [
   {
    "id": "https-remoteok-com-remote-jobs-remote-content-marketing-manager-salesloft-1138967",
@@ -26,7 +26,7 @@
    "years": 5,
    "summary": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. We\u00e2\u0080\u0099re building the industry\u00e2\u0080\u0099s first Predictive Revenue Syste",
    "first_seen": "2026-12-16",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -81,55 +81,29 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-fr-jobs-companies-jitter-video-content-marketing-lead-paris-393456",
-   "title": "Content Marketing Lead",
-   "company": "Jitter Video",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/jitter-video/content-marketing-lead-paris-393456",
-   "score": 45,
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-quantum-head-of-content-london-331548",
+   "title": "Head of Content",
+   "company": "Quantum",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/head-of-content-london-331548",
+   "score": 49,
    "matched": [
-    "sponsorship or relocation",
-    "positioning",
+    "messaging frameworks",
     "tone of voice",
+    "brand voice",
     "editorial",
-    "narrative",
-    "launch",
+    "seo",
+    "landing page",
+    "email",
+    "campaign",
     "ai",
-    "brief",
     "in-house",
-    "instagram",
-    "5+ years"
+    "fintech"
    ],
-   "years": 5,
-   "summary": "tl;dr \ud83e\udd1d You\u2019ll be the first content marketer at Jitter , owning how we tell our story to the world \u270d\ufe0f You are a hands-on writer and audience builder : great taste, an AI-native way of working, and a track record of making content spread \ud83d\udccd Based in Paris (in-person) \u2013 relocation packages if needed \ud83c\uddec\ud83c\udde7 We\u2019re an international team and work in English \ud83d\udcb0 Competitive base salary based on experience + Sto",
+   "years": null,
+   "summary": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in",
    "first_seen": "2026-12-16",
    "is_new": true
-  },
-  {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
-   "is_new": false
   },
   {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
@@ -155,6 +129,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -208,58 +208,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-wellhub-senior-pr-manager-europe-united-kingdom-480507",
-   "title": "Senior PR Manager, Europe",
-   "company": "Wellhub",
-   "location": "United Kingdom",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wellhub/senior-pr-manager-europe-united-kingdom-480507",
-   "score": 43,
-   "matched": [
-    "multi-market",
-    "localized",
-    "geo",
-    "native english",
-    "native-level english",
-    "ai",
-    "corporate communications",
-    "briefing",
-    "agency",
-    "in-house",
-    "b2b",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep\u2014all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we're on a mission to make ",
-   "first_seen": "2026-12-16",
-   "is_new": true
-  },
-  {
-   "id": "https-jobicy-com-jobs-169233-senior-pr-manager-europe",
-   "title": "Senior PR Manager, Europe",
-   "company": "Wellhub",
-   "location": "UK",
-   "url": "https://jobicy.com/jobs/169233-senior-pr-manager-europe",
-   "score": 43,
-   "matched": [
-    "multi-market",
-    "localized",
-    "geo",
-    "native english",
-    "native-level english",
-    "ai",
-    "corporate communications",
-    "briefing",
-    "agency",
-    "in-house",
-    "b2b",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep\u2014all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we\u2019re on a mission to make ",
-   "first_seen": "2026-12-16",
-   "is_new": true
-  },
-  {
    "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
    "title": "Sr. Copywriter - Kraken Pro",
    "company": "kraken.com",
@@ -283,6 +231,31 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-gympass-senior-pr-manager-europe-348955",
+   "title": "Senior PR Manager, Europe",
+   "company": "gympass",
+   "location": "Not stated",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gympass/senior-pr-manager-europe-348955",
+   "score": 41,
+   "matched": [
+    "multi-market",
+    "localized",
+    "geo",
+    "native english",
+    "native-level english",
+    "ai",
+    "corporate communications",
+    "briefing",
+    "agency",
+    "in-house",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "<p><strong>Your wellbeing, our mission. Join a company shaping a healthier world.</strong></p> <p><strong>GET TO KNOW US</strong></p> <p>At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep\u2014all in one simple subscription. Headquartered in NYC with team members in Europe, North Ame",
+   "first_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -429,6 +402,50 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-planet-a-brand-and-communications-associate-berlin-9856",
+   "title": "Brand and Communications Associate (m/f/d)",
+   "company": "Planet A",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/planet-a/brand-and-communications-associate-berlin-9856",
+   "score": 35,
+   "matched": [
+    "tone of voice",
+    "head of brand",
+    "copywriting",
+    "concept",
+    "film",
+    "launch",
+    "ai",
+    "agency"
+   ],
+   "years": null,
+   "summary": "Six months internship, full-time (40 hrs/week), starting January 2027 Remote, based in Europe, with working hours that overlap with ours (CET \u00b12h) About Planet A Planet A is an early-stage VC backing European deeptech founders from first cheque to industrial scale. We take a scientific approach to identify groundbreaking solutions across energy, the bio-economy, manufacturing and infrastructure. F",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-synthesia-senior-performance-copywriter-web-london-352359",
+   "title": "Senior Performance Copywriter, Web",
+   "company": "Synthesia",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/synthesia/senior-performance-copywriter-web-london-352359",
+   "score": 34,
+   "matched": [
+    "positioning",
+    "copywriting",
+    "copywriter",
+    "web copy",
+    "blog",
+    "conversion",
+    "ai",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "Synthesia is the world\u2019s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US. As AI continues to shape the way we live and work, Synthesia develops products to enhance visual communication and enterprise skill development, helping people work better and stay at the cent",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763910",
    "title": "Manager Creative Optimization temporary assignment",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -449,6 +466,52 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-11-23",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-whalar-senior-social-creative-london-231395",
+   "title": "Senior Social Creative",
+   "company": "Whalar",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/whalar/senior-social-creative-london-231395",
+   "score": 33,
+   "matched": [
+    "copywriting",
+    "concept",
+    "storytelling",
+    "film",
+    "brief",
+    "agency",
+    "tiktok",
+    "instagram",
+    "6+ years"
+   ],
+   "years": 6,
+   "summary": "<p><strong>Job Title:</strong> Senior Social Creative</p> <p><strong>Work Location: </strong>Farringdon, London</p> <p><strong>Start Date</strong>: February 2027</p> <h2> </h2> <p>Whalar, part of Accenture Song is the leading, most awarded Creator and Social agency. We transform brands into cultural drivers by unlocking the full creative power of Creators.<br><br>We go beyond the conventional soci",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-whalarinc-senior-social-creative-london-182007",
+   "title": "Senior Social Creative",
+   "company": "whalarinc",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/whalarinc/senior-social-creative-london-182007",
+   "score": 33,
+   "matched": [
+    "copywriting",
+    "concept",
+    "storytelling",
+    "film",
+    "brief",
+    "agency",
+    "tiktok",
+    "instagram",
+    "6+ years"
+   ],
+   "years": 6,
+   "summary": "<p><strong>Job Title:</strong> Senior Social Creative</p> <p><strong>Work Location: </strong>Farringdon, London</p> <p><strong>Start Date</strong>: February 2027</p> <h2> </h2> <p>Whalar, part of Accenture Song is the leading, most awarded Creator and Social agency. We transform brands into cultural drivers by unlocking the full creative power of Creators.<br><br>We go beyond the conventional soci",
+   "first_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -493,6 +556,48 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-andurilindustries-director-european-communications-amsterdam-229940",
+   "title": "Director, European Communications",
+   "company": "Andurilindustries",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/andurilindustries/director-european-communications-amsterdam-229940",
+   "score": 28,
+   "matched": [
+    "positioning",
+    "narrative",
+    "across markets",
+    "ai",
+    "agency",
+    "stakeholder",
+    "10+ years"
+   ],
+   "years": 10,
+   "summary": "<div class=\"content-intro\"><p>Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of syste",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-andurilindustries-director-european-communications-london-36688",
+   "title": "Director, European Communications",
+   "company": "Andurilindustries",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/director-european-communications-london-36688",
+   "score": 28,
+   "matched": [
+    "positioning",
+    "narrative",
+    "across markets",
+    "ai",
+    "agency",
+    "stakeholder",
+    "10+ years"
+   ],
+   "years": 10,
+   "summary": "<div class=\"content-intro\"><p>Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of syste",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31758773",
    "title": "Art Director, Beauty - H&M Creative Studios",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -511,49 +616,6 @@
    "years": null,
    "summary": "Job Description WHAT YOU\u2019LL DO As an Art Director, Beauty, you\u2019ll be responsible for shaping inspiring and commercially relevant beauty content across Editorial, Category Inspiration, and Lookbook productions. Combining strong creative vision with deep beauty expertise, you\u2019ll lead concept development from idea through execution, ensuring every asset reflects the brand\u2019s visual identity and resona",
    "first_seen": "2026-11-20",
-   "is_new": false
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-seo-content-manager-contract-healthy-gamer-1138818",
-   "title": "SEO Content Manager (Contract)",
-   "company": "Healthy Gamer",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
-   "score": 26,
-   "matched": [
-    "seo",
-    "geo",
-    "aeo",
-    "blog",
-    "email",
-    "cms",
-    "ai",
-    "agency"
-   ],
-   "years": null,
-   "summary": "About Healthy Gamer If you grew up on the Internet like us, you know mental health is more important than ever. But many people face obstacles when seeking traditional mental health care, like finding the right support or having the right insurance. At Healthy Gamer, we think modern mental health care should be inclusive and affordable. Our coaching service has helped over 13,000 people across 77 ",
-   "first_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-nl-jobs-companies-keylane-senior-internal-external-communications-manager-utrecht-475548",
-   "title": "Senior Internal & External Communications Manager",
-   "company": "Keylane",
-   "location": "Utrecht, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/keylane/senior-internal-external-communications-manager-utrecht-475548",
-   "score": 26,
-   "matched": [
-    "ai",
-    "public relations",
-    "internal communications",
-    "corporate communications",
-    "agency",
-    "in-house",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "What do colleagues need to hear when Keylane makes a big move? What would make an industry journalist pick up the phone and call us? You\u2019ll work directly with senior leaders to answer both questions, with the scope to shape the message and the ownership to get it out. Key about your role Lead Keylane\u2019s internal communications, analyst relations and trade PR across its core markets. Help colleagues",
-   "first_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -599,6 +661,47 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-cosine-pr-communications-manager-london-119763",
+   "title": "PR & Communications Manager",
+   "company": "Cosine",
+   "location": "London Office",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/cosine/pr-communications-manager-london-119763",
+   "score": 23,
+   "matched": [
+    "narrative",
+    "email",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "in-house"
+   ],
+   "years": null,
+   "summary": "Job title: PR & Communications Manager Location: London; full in-office working as default Start date: ASAP Reports to: Head of Marketing Applications close 4th January 2027. We review on a rolling basis and may interview before then, so apply early. ___________________________________________________________________________ Make Cosine the AI company everyone in the room has heard of Cosine is a ",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-olr-holdings-ltd-trading-as-dfyne-expert-campaign-manager-uddingston-10596",
+   "title": "Expert Campaign Manager",
+   "company": "OLR Holdings Ltd trading as DFYNE",
+   "location": "Uddingston",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olr-holdings-ltd-trading-as-dfyne/expert-campaign-manager-uddingston-10596",
+   "score": 23,
+   "matched": [
+    "copywriting",
+    "creative direction",
+    "campaign",
+    "launch",
+    "e-commerce",
+    "tiktok"
+   ],
+   "years": null,
+   "summary": "Role: Expert Campaign Manager Location: DFYNE HQ, 1 Forrest Gate, Uddingston, G71 5PG Work Location: Onsite About You: Are you creative and strategic and do you thrives on creating new ideas? Do you love bringing an idea to life that really connects with people? Do you love planning and delivering on multi-channel campaigns? Do you thrive in a fast-paced environment and working towards challenging",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
    "title": "Content Design Manager",
    "company": "getyourguide",
@@ -617,28 +720,6 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-fr-jobs-companies-hcompany-executive-events-and-communications-manager-paris-451057",
-   "title": "Executive Events and Communications Manager",
-   "company": "Hcompany",
-   "location": "Hybrid Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/executive-events-and-communications-manager-paris-451057",
-   "score": 21,
-   "matched": [
-    "editorial",
-    "storytelling",
-    "native-level english",
-    "ai",
-    "briefing",
-    "brief",
-    "b2b",
-    "- asks only 2 years"
-   ],
-   "years": 2,
-   "summary": "H Company is an AI research and product company building autonomous agents for the enterprise. We combine proprietary models (Holo), computer-use agents, an orchestration platform and hands-on engineering into a single system designed for production use. Our agents operate any software the way a person does, with no API and no rebuilt stack. They rank #1 on OSWorld-Verified, the leading computer-u",
-   "first_seen": "2026-12-16",
-   "is_new": true
   },
   {
    "id": "https-www-arbeitnow-nl-jobs-companies-indg-remote-senior-creative-project-manager-amsterdam-371582",
@@ -661,10 +742,32 @@
    "is_new": false
   },
   {
+   "id": "https-remoteok-com-remote-jobs-remote-panel-content-manager-m3usa-1139013",
+   "title": "Panel Content Manager",
+   "company": "M3USA",
+   "location": "UK Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+   "score": 20,
+   "matched": [
+    "brand guidelines",
+    "editorial",
+    "storytelling",
+    "seo",
+    "email",
+    "stakeholder",
+    "- keyword research",
+    "- asks only 3 years"
+   ],
+   "years": 3,
+   "summary": "Company Description About M3: \u00c2 A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 I",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "https-www-arbeitnow-com-jobs-companies-alphapet-ventures-gmbh-creative-strategist-munich-121024",
    "title": "Creative Strategist (m/w/d)",
    "company": "Alphapet Ventures GmbH",
-   "location": "Munich",
+   "location": "Berlin",
    "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/creative-strategist-munich-121024",
    "score": 19,
    "matched": [
@@ -680,7 +783,7 @@
    "years": null,
    "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in M\u00fcnchen Vom Skript zum Napf: Dein Impact f\u00fcr gesunde Tiernahrung . Gute Ern\u00e4hrung f\u00fcr Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Menschen \u00fcberzeugt. Genau diese Geschichten schreibst du. Als Creative Strategist bei AlphaPet verantwortest du die Ads f\u00fcr Wolfsblut, unsere gr",
    "first_seen": "2026-12-16",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
