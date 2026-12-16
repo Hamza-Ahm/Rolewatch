@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-15 03:15 UTC",
- "scanned": 3896,
+ "updated": "2026-12-16 02:50 UTC",
+ "scanned": 3915,
  "roles": [
+  {
+   "id": "https-remoteok-com-remote-jobs-remote-content-marketing-manager-salesloft-1138967",
+   "title": "Content Marketing Manager",
+   "company": "Salesloft",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+   "score": 71,
+   "matched": [
+    "brand voice",
+    "copywriting",
+    "concept",
+    "editorial",
+    "seo",
+    "aeo",
+    "web copy",
+    "blog",
+    "ad copy",
+    "conversion",
+    "email",
+    "cms"
+   ],
+   "years": 5,
+   "summary": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. We\u00e2\u0080\u0099re building the industry\u00e2\u0080\u0099s first Predictive Revenue Syste",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
    "title": "Senior Copywriter",
@@ -55,30 +81,29 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "New York, US, New York",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
+   "id": "https-www-arbeitnow-fr-jobs-companies-jitter-video-content-marketing-lead-paris-393456",
+   "title": "Content Marketing Lead",
+   "company": "Jitter Video",
+   "location": "Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/jitter-video/content-marketing-lead-paris-393456",
    "score": 45,
    "matched": [
     "sponsorship or relocation",
     "positioning",
+    "tone of voice",
     "editorial",
     "narrative",
-    "localize",
+    "launch",
     "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
+    "brief",
+    "in-house",
+    "instagram",
+    "5+ years"
    ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-05",
-   "is_new": false
+   "years": 5,
+   "summary": "tl;dr \ud83e\udd1d You\u2019ll be the first content marketer at Jitter , owning how we tell our story to the world \u270d\ufe0f You are a hands-on writer and audience builder : great taste, an AI-native way of working, and a track record of making content spread \ud83d\udccd Based in Paris (in-person) \u2013 relocation packages if needed \ud83c\uddec\ud83c\udde7 We\u2019re an international team and work in English \ud83d\udcb0 Competitive base salary based on experience + Sto",
+   "first_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
@@ -107,6 +132,32 @@
    "is_new": false
   },
   {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "New York, US, New York",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31849271",
    "title": "Senior Copywriter",
    "company": "Legora AB",
@@ -130,7 +181,7 @@
    "years": null,
    "summary": "The role Legal work is changing, and the way Legora shows up in the world has to keep pace. As Senior Copywriter, you'll shape how lawyers, law firms and in-house legal teams understand and feel about Legora, from the campaign line on a billboard to the words inside the product. You'll take a complex, technical subject and make it feel human, credible and worth caring about. You'll work in our glo",
    "first_seen": "2026-12-15",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-copywriter-gravity-global-1138856",
@@ -155,6 +206,58 @@
    "summary": "\u00f0\u009f\u008c\u008d Join Our Global Team \u00c2 \u00c2 Gravity Global is the world\u00e2\u0080\u0099s most awarded marketing consultancy specialising in brands operating in complex markets. Led by strategy, innovation, technology, data, and creativity, we create brand-and-demand marketing programmes that drive transformational growth for our clients. \u00c2 With 14 wholly owned offices across the US, Europe and APAC, and our Global Talent Hu",
    "first_seen": "2026-12-12",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-wellhub-senior-pr-manager-europe-united-kingdom-480507",
+   "title": "Senior PR Manager, Europe",
+   "company": "Wellhub",
+   "location": "United Kingdom",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wellhub/senior-pr-manager-europe-united-kingdom-480507",
+   "score": 43,
+   "matched": [
+    "multi-market",
+    "localized",
+    "geo",
+    "native english",
+    "native-level english",
+    "ai",
+    "corporate communications",
+    "briefing",
+    "agency",
+    "in-house",
+    "b2b",
+    "instagram"
+   ],
+   "years": null,
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep\u2014all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we're on a mission to make ",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "https-jobicy-com-jobs-169233-senior-pr-manager-europe",
+   "title": "Senior PR Manager, Europe",
+   "company": "Wellhub",
+   "location": "UK",
+   "url": "https://jobicy.com/jobs/169233-senior-pr-manager-europe",
+   "score": 43,
+   "matched": [
+    "multi-market",
+    "localized",
+    "geo",
+    "native english",
+    "native-level english",
+    "ai",
+    "corporate communications",
+    "briefing",
+    "agency",
+    "in-house",
+    "b2b",
+    "instagram"
+   ],
+   "years": null,
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep\u2014all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we\u2019re on a mission to make ",
+   "first_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
@@ -348,52 +451,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-vmlenterprisesolutions-senior-content-designer-uk-london-230294",
-   "title": "Senior Content Designer UK",
-   "company": "Vmlenterprisesolutions",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/senior-content-designer-uk-london-230294",
-   "score": 33,
-   "matched": [
-    "concept",
-    "editorial",
-    "storytelling",
-    "narrative",
-    "conversion",
-    "campaign",
-    "launch",
-    "ai",
-    "e-commerce"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4> <p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platform",
-   "first_seen": "2026-12-15",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-wundermanthompson-senior-content-designer-uk-london-55453",
-   "title": "Senior Content Designer UK",
-   "company": "Wundermanthompson",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-content-designer-uk-london-55453",
-   "score": 32,
-   "matched": [
-    "concept",
-    "editorial",
-    "storytelling",
-    "narrative",
-    "conversion",
-    "campaign",
-    "launch",
-    "ai",
-    "e-commerce"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a <strong>Human First</strong> philosophy, VML is known for its innovative work for brands and consistently ranks among the world\u2019s leading creative companies, including the WARC",
-   "first_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
    "title": "Creative Strategist, Campaign",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -413,27 +470,6 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences.. Tog",
    "first_seen": "2026-11-23",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-attio-communications-lead-london-358139",
-   "title": "Communications Lead",
-   "company": "Attio",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/communications-lead-london-358139",
-   "score": 30,
-   "matched": [
-    "positioning",
-    "editorial",
-    "storytelling",
-    "narrative",
-    "go-to-market",
-    "ai",
-    "internal communications"
-   ],
-   "years": null,
-   "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of the world's best investors: GV (Google Ventures), Redpoint, Balderton, Point Nine, and 01A. We hire builders who thrive on complex technical c",
-   "first_seen": "2026-12-15",
-   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -563,26 +599,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-eye-security-social-media-and-communication-executive-amsterdam-238358",
-   "title": "Social Media and Communication Executive (m/f/x)",
-   "company": "Eye Security",
-   "location": "Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/eye-security/social-media-and-communication-executive-amsterdam-238358",
-   "score": 24,
-   "matched": [
-    "copywriting",
-    "editorial",
-    "ai",
-    "thought leadership",
-    "b2b",
-    "reddit"
-   ],
-   "years": null,
-   "summary": "Social Media & Communications Executive About this role As Social Media & Communications Executive, you will join Eye Security at an exciting stage of growth and help shape how we communicate with cybersecurity practitioners, business leaders, customers, and the wider public across Europe. You will own our social presence as a strategic communications and distribution function, building an editori",
-   "first_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
    "title": "Content Design Manager",
    "company": "getyourguide",
@@ -603,6 +619,28 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-fr-jobs-companies-hcompany-executive-events-and-communications-manager-paris-451057",
+   "title": "Executive Events and Communications Manager",
+   "company": "Hcompany",
+   "location": "Hybrid Paris",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/executive-events-and-communications-manager-paris-451057",
+   "score": 21,
+   "matched": [
+    "editorial",
+    "storytelling",
+    "native-level english",
+    "ai",
+    "briefing",
+    "brief",
+    "b2b",
+    "- asks only 2 years"
+   ],
+   "years": 2,
+   "summary": "H Company is an AI research and product company building autonomous agents for the enterprise. We combine proprietary models (Holo), computer-use agents, an orchestration platform and hands-on engineering into a single system designed for production use. Our agents operate any software the way a person does, with no API and no rebuilt stack. They rank #1 on OSWorld-Verified, the leading computer-u",
+   "first_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "https-www-arbeitnow-nl-jobs-companies-indg-remote-senior-creative-project-manager-amsterdam-371582",
    "title": "Senior Creative Project Manager",
    "company": "INDG",
@@ -620,6 +658,28 @@
    "years": 5,
    "summary": "INDG builds the systems behind large-scale visual content production. We turn physical products into digital twins, CGI content, interactive experiences, and automated product visuals for global brands that need quality, consistency, and scale. As Senior Project Manager , you own the delivery rhythm for complex client programs where design, 3D production, development, review cycles, vendors, and b",
    "first_seen": "2026-12-15",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-alphapet-ventures-gmbh-creative-strategist-munich-121024",
+   "title": "Creative Strategist (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "location": "Munich",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/creative-strategist-munich-121024",
+   "score": 19,
+   "matched": [
+    "copywriting",
+    "storytelling",
+    "briefing",
+    "fmcg",
+    "e-commerce",
+    "d2c",
+    "instagram",
+    "- ads manager"
+   ],
+   "years": null,
+   "summary": "Werde Teil unseres Teams Festanstellung, unbefristet, Vollzeit, Remote in Deutschland oder vor Ort in M\u00fcnchen Vom Skript zum Napf: Dein Impact f\u00fcr gesunde Tiernahrung . Gute Ern\u00e4hrung f\u00fcr Hunde beginnt nicht im Regal. Sie beginnt mit einer Geschichte, die Menschen \u00fcberzeugt. Genau diese Geschichten schreibst du. Als Creative Strategist bei AlphaPet verantwortest du die Ads f\u00fcr Wolfsblut, unsere gr",
+   "first_seen": "2026-12-16",
    "is_new": true
   },
   {
@@ -659,26 +719,6 @@
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-oyster-bay-venture-capital-marketing-communications-manager-hamburg-143555",
-   "title": "Marketing & Communications Manager (m/f/d)",
-   "company": "Oyster Bay Venture Capital",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/oyster-bay-venture-capital/marketing-communications-manager-hamburg-143555",
-   "score": 19,
-   "matched": [
-    "editorial",
-    "ai",
-    "b2b",
-    "food",
-    "sustainability",
-    "4+ years"
-   ],
-   "years": 4,
-   "summary": "Our core belief is that the global food system needs to be rethought and transformed in the next decade, and our job is to back the most daring founders building towards that future. Oyster Bay is a European Food- & AgTech early-stage fund, investing from Seed to Series A across the entire food value chain: from autonomous robots, biotech and crop genetics, to tomorrow's favourite consumer brands.",
-   "first_seen": "2026-12-15",
-   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
