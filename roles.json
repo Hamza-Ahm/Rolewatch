@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 14:00 UTC",
- "scanned": 3841,
+ "updated": "2026-12-18 13:41 UTC",
+ "scanned": 3825,
  "roles": [
   {
    "id": "https-remoteok-com-remote-jobs-remote-content-marketing-manager-salesloft-1138967",
@@ -81,32 +81,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "New York, US, New York",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -130,6 +104,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "New York, US, New York",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-05",
    "is_new": false
   },
   {
@@ -283,29 +283,6 @@
    "is_new": false
   },
   {
-   "id": "https-careers-doodle-com-jobs-8558865-senior-brand-content-manager-all-genders",
-   "title": "Senior Brand & Content Manager (all genders)",
-   "company": "Doodle",
-   "location": "Germany Kohlfurter Str. 41-43 10999 Berlin Germany London London United Kingdom",
-   "url": "https://careers.doodle.com/jobs/8558865-senior-brand-content-manager-all-genders",
-   "score": 37,
-   "matched": [
-    "positioning",
-    "brand voice",
-    "editorial",
-    "narrative",
-    "seo",
-    "launch",
-    "ai",
-    "thought leadership",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "Build the Organic Engine. Turn Content into Demand. Doodle is a B2B SaaS platform used by millions of professionals to coordinate meetings and collaboration. We are expanding from a scheduling product into a broader productivity and coordination platform, and we are launching the next generation of Doodle to the market. We are looking for a Brand & Content Manager with commercial instincts to buil",
-   "first_seen": "2026-10-27",
-   "is_new": false
-  },
-  {
    "id": "https-jobs-ashbyhq-com-backmarket-1a51a66b-f0b4-41c4-a293-071751938f55",
    "title": "Director of Global Communications",
    "company": "backmarket",
@@ -372,7 +349,7 @@
    "years": 2,
    "summary": "Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a profitable, growth-stage B2B SaaS company transforming how organizations manage and measure employee performance. Our AI-enabled platform is widely adopted for its customizable performance proce",
    "first_seen": "2026-12-17",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
@@ -438,27 +415,6 @@
    "is_new": false
   },
   {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31741372",
-   "title": "Development Manager, Creative Studios",
-   "company": "H & M Hennes & Mauritz GBC AB",
-   "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31741372",
-   "score": 25,
-   "matched": [
-    "creative strategy",
-    "concept",
-    "editorial",
-    "storytelling",
-    "ai",
-    "stakeholder",
-    "e-commerce"
-   ],
-   "years": null,
-   "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
-   "first_seen": "2026-11-17",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
    "title": "Content Writer, Global",
    "company": "adyen",
@@ -480,6 +436,28 @@
    "is_new": false
   },
   {
+   "id": "https-job-boards-greenhouse-io-wolt-jobs-8497839",
+   "title": "Marketing Manager, Paid & Brand Channels",
+   "company": "wolt",
+   "location": "Athens, Greece; Helsinki, Finland; London, England",
+   "url": "https://job-boards.greenhouse.io/wolt/jobs/8497839",
+   "score": 25,
+   "matched": [
+    "campaign",
+    "launch",
+    "ai",
+    "agency management",
+    "brief",
+    "agency",
+    "b2b",
+    "food"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><h2><span data-sheets-root=\"1\">About Wolt</span></h2> <p><span data-sheets-root=\"1\">At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we\u2019re building the delivery of (almost) everything and you\u2019ll find us in over 500 cities in 30 countries around the world. In ",
+   "first_seen": "2026-12-18",
+   "is_new": true
+  },
+  {
    "id": "https-www-arbeitnow-nl-jobs-companies-priva-stage-marketing-communicatie-copywriting-de-lier-403071",
    "title": "Stage Marketing & Communicatie Copywriting",
    "company": "Priva",
@@ -495,26 +473,62 @@
    "years": null,
    "summary": "Ga aan de slag met echte content en ontwikkel jouw schrijftalent Wil jij jouw schrijftalent verder ontwikkelen en leren hoe je technische kennis en innovatieve oplossingen vertaalt naar heldere, aansprekende content? Tijdens deze stage krijg je de ruimte om veel te schrijven, nieuwe onderwerpen te ontdekken en te leren hoe je verschillende doelgroepen bereikt met de juiste boodschap. Je komt terec",
    "first_seen": "2026-12-17",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-ninjaone-senior-communications-manager-berlin-165478",
+   "title": "Senior Communications Manager",
+   "company": "Ninjaone",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-communications-manager-berlin-165478",
+   "score": 23,
+   "matched": [
+    "narrative",
+    "public relations",
+    "thought leadership",
+    "agency management",
+    "agency"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><h3>About us</h3> <p>NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries<br><br>The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations ",
+   "first_seen": "2026-12-18",
    "is_new": true
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-mistralai-customer-advocacy-storytelling-manager-london-206895",
-   "title": "Customer Advocacy & Storytelling Manager",
-   "company": "Mistral.ai",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/customer-advocacy-storytelling-manager-london-206895",
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-ninjaone-senior-communications-manager-318251",
+   "title": "Senior Communications Manager",
+   "company": "Ninjaone",
+   "location": "Not stated",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ninjaone/senior-communications-manager-318251",
    "score": 23,
    "matched": [
-    "sponsorship or relocation",
-    "editorial",
-    "storytelling",
-    "ai",
-    "briefing",
-    "b2b"
+    "narrative",
+    "public relations",
+    "thought leadership",
+    "agency management",
+    "agency"
    ],
    "years": null,
-   "summary": "About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms. We are a dynamic, collaborative team passionate",
-   "first_seen": "2026-12-17",
+   "summary": "<div class=\"content-intro\"><h3>About us</h3> <p>NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries<br><br>The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations ",
+   "first_seen": "2026-12-18",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-vmlenterprisesolutions-senior-copywriter-london-493485",
+   "title": "Senior Copywriter",
+   "company": "Vmlenterprisesolutions",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/senior-copywriter-london-493485",
+   "score": 23,
+   "matched": [
+    "copywriting",
+    "copywriter",
+    "storytelling",
+    "ai"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4> <p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platform",
+   "first_seen": "2026-12-18",
    "is_new": true
   },
   {
