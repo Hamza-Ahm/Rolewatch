@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 13:41 UTC",
- "scanned": 3825,
+ "updated": "2026-12-19 12:58 UTC",
+ "scanned": 3795,
  "roles": [
   {
    "id": "https-remoteok-com-remote-jobs-remote-content-marketing-manager-salesloft-1138967",
@@ -234,6 +234,29 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-isaraerospace-director-marketing-branding-parsdorf-bavaria-175854",
+   "title": "Director Marketing & Branding (f/m/d)",
+   "company": "isaraerospace",
+   "location": "Parsdorf, Bavaria",
+   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/director-marketing-branding-parsdorf-bavaria-175854",
+   "score": 39,
+   "matched": [
+    "positioning",
+    "brand strategy",
+    "messaging framework",
+    "brand architecture",
+    "go-to-market",
+    "launch",
+    "brief",
+    "b2b",
+    "10+ years"
+   ],
+   "years": 10,
+   "summary": "<p><strong>Mission Brief </strong></p> <p><span data-contrast=\"auto\">Isar Aerospace is entering an exciting new growth phase, advancing to the delivery of commercial launch services for institutional, governmental, and commercial customers worldwide.</span><span data-ccp-props=\"{}\"> </span></p> <p><span data-contrast=\"auto\">We are seeking a strategic and hands-on </span><strong><span data-contrast",
+   "first_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-7895373",
    "title": "Senior B2B Content Marketing Manager, Global",
    "company": "adyen",
@@ -283,6 +306,30 @@
    "is_new": false
   },
   {
+   "id": "https-careers-hellofresh-com-global-en-job-8499509-gh_jid-8499509",
+   "title": "Marketing Manager - Paid Creative Strategy",
+   "company": "hellofresh",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://careers.hellofresh.com/global/en/job/8499509?gh_jid=8499509",
+   "score": 37,
+   "matched": [
+    "brand strategy",
+    "creative strategy",
+    "concept",
+    "multiple markets",
+    "briefing",
+    "brief",
+    "agency",
+    "d2c",
+    "food",
+    "tiktok"
+   ],
+   "years": null,
+   "summary": "<h2><strong>Job Description</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that <strong>creative is now the single largest performance lever on Meta</strong>. Andromeda rewards conceptually distinct creatives \u2014 not variations \u2014 and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow. </p> <p>This role owns the up",
+   "first_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-backmarket-1a51a66b-f0b4-41c4-a293-071751938f55",
    "title": "Director of Global Communications",
    "company": "backmarket",
@@ -325,6 +372,29 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-11-23",
    "is_new": false
+  },
+  {
+   "id": "https-jobicy-com-jobs-156148-content-marketing-lead-insights",
+   "title": "Content Marketing Lead, Insights",
+   "company": "TRM Labs",
+   "location": "UK, USA",
+   "url": "https://jobicy.com/jobs/156148-content-marketing-lead-insights",
+   "score": 33,
+   "matched": [
+    "concept",
+    "editorial",
+    "storytelling",
+    "narrative",
+    "seo",
+    "geo",
+    "blog",
+    "ai",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM Labs is building the c",
+   "first_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-creative-strategy-manager-performyard-1139035",
@@ -373,6 +443,28 @@
    "is_new": false
   },
   {
+   "id": "https-jobicy-com-jobs-163171-lead-creative-motion-design",
+   "title": "Lead Creative (Motion Design)",
+   "company": "Superside",
+   "location": "LATAM",
+   "url": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
+   "score": 31,
+   "matched": [
+    "creative direction",
+    "creative strategy",
+    "creative lead",
+    "ai",
+    "mentor",
+    "agency",
+    "in-house",
+    "6+ years"
+   ],
+   "years": 6,
+   "summary": "Superside is looking for a Lead Creative (Motion Design) to push the boundaries of what\u2019s possible in motion and animation. In this role, you\u2019ll lead a global team of top-tier creatives, delivering world-class motion graphics, digital ads, explainer videos, promos, animated presentations, and more. You\u2019ll shape creative strategy, inspire your team, and partner with leading global brands to deliver",
+   "first_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -392,6 +484,27 @@
    "summary": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re ",
    "first_seen": "2026-11-06",
    "is_new": false
+  },
+  {
+   "id": "https-jobs-ashbyhq-com-supercell-1c784550-6c75-446d-b9d2-427a6ac54750",
+   "title": "Games and Brand Communications Lead",
+   "company": "supercell",
+   "location": "Helsinki",
+   "url": "https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750",
+   "score": 29,
+   "matched": [
+    "storytelling",
+    "multi-market",
+    "go-to-market",
+    "ai",
+    "corporate communications",
+    "mentor",
+    "agency"
+   ],
+   "years": null,
+   "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/7fb5324a-5311-4749-939e-79f25f4f2401/new keyart (3).jpeg] WE MAKE GAMES THAT MILLIONS OF PEOPLE PLAY EVERY DAY, AND WE WANT THEM TO HAVE AN EVEN BIGGER PLACE IN POP CULTURE. YOU\u2019LL LEAD GLOBAL CONSUMER PR ACROSS OUR GAMES, PARTNERING WITH OUR GAME MARKETING LEADS LIKE A TRUSTED INTERNAL AGENCY WHILE BUILDING A LO",
+   "first_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31758773",
@@ -455,81 +568,7 @@
    "years": null,
    "summary": "<div class=\"content-intro\"><h2><span data-sheets-root=\"1\">About Wolt</span></h2> <p><span data-sheets-root=\"1\">At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we\u2019re building the delivery of (almost) everything and you\u2019ll find us in over 500 cities in 30 countries around the world. In ",
    "first_seen": "2026-12-18",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-nl-jobs-companies-priva-stage-marketing-communicatie-copywriting-de-lier-403071",
-   "title": "Stage Marketing & Communicatie Copywriting",
-   "company": "Priva",
-   "location": "De Lier, Zuid-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/priva/stage-marketing-communicatie-copywriting-de-lier-403071",
-   "score": 24,
-   "matched": [
-    "tone of voice",
-    "copywriting",
-    "copywriter",
-    "seo"
-   ],
-   "years": null,
-   "summary": "Ga aan de slag met echte content en ontwikkel jouw schrijftalent Wil jij jouw schrijftalent verder ontwikkelen en leren hoe je technische kennis en innovatieve oplossingen vertaalt naar heldere, aansprekende content? Tijdens deze stage krijg je de ruimte om veel te schrijven, nieuwe onderwerpen te ontdekken en te leren hoe je verschillende doelgroepen bereikt met de juiste boodschap. Je komt terec",
-   "first_seen": "2026-12-17",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-ninjaone-senior-communications-manager-berlin-165478",
-   "title": "Senior Communications Manager",
-   "company": "Ninjaone",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ninjaone/senior-communications-manager-berlin-165478",
-   "score": 23,
-   "matched": [
-    "narrative",
-    "public relations",
-    "thought leadership",
-    "agency management",
-    "agency"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h3>About us</h3> <p>NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries<br><br>The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations ",
-   "first_seen": "2026-12-18",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-ninjaone-senior-communications-manager-318251",
-   "title": "Senior Communications Manager",
-   "company": "Ninjaone",
-   "location": "Not stated",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/ninjaone/senior-communications-manager-318251",
-   "score": 23,
-   "matched": [
-    "narrative",
-    "public relations",
-    "thought leadership",
-    "agency management",
-    "agency"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h3>About us</h3> <p>NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries<br><br>The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations ",
-   "first_seen": "2026-12-18",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-vmlenterprisesolutions-senior-copywriter-london-493485",
-   "title": "Senior Copywriter",
-   "company": "Vmlenterprisesolutions",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/vmlenterprisesolutions/senior-copywriter-london-493485",
-   "score": 23,
-   "matched": [
-    "copywriting",
-    "copywriter",
-    "storytelling",
-    "ai"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4> <p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platform",
-   "first_seen": "2026-12-18",
-   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
@@ -550,6 +589,43 @@
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
    "is_new": false
+  },
+  {
+   "id": "https-remoteok-com-remote-jobs-remote-head-of-marketing-communications-garden3d-1139114",
+   "title": "Head of Marketing & Communications",
+   "company": "garden3d",
+   "location": "Remote",
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+   "score": 22,
+   "matched": [
+    "editorial",
+    "narrative",
+    "ai",
+    "brief",
+    "tiktok",
+    "instagram"
+   ],
+   "years": null,
+   "summary": "We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting link \u00f0\u009f\u008c\u008e About garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and in",
+   "first_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-wundermanthompson-senior-copywriter-london-19948",
+   "title": "Senior Copywriter",
+   "company": "Wundermanthompson",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-copywriter-london-19948",
+   "score": 21,
+   "matched": [
+    "copywriting",
+    "copywriter",
+    "storytelling"
+   ],
+   "years": null,
+   "summary": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a <strong>Human First</strong> philosophy, VML is known for its innovative work for brands and consistently ranks among the world\u2019s leading creative companies, including the WARC",
+   "first_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-panel-content-manager-m3usa-1139013",
@@ -610,6 +686,26 @@
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-we-are-social-1-creative-director-concept-automotive-munich-101198",
+   "title": "Creative Director Concept Automotive (m/w/d)",
+   "company": "We Are Social 1",
+   "location": "Munich, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/we-are-social-1/creative-director-concept-automotive-munich-101198",
+   "score": 17,
+   "matched": [
+    "concept",
+    "storytelling",
+    "agency",
+    "b2b",
+    "tiktok",
+    "instagram"
+   ],
+   "years": null,
+   "summary": "Wir suchen am Standort M\u00fcnchen nach einem/r Creative Director Concept Automotive (m/w/d) zur kreativen F\u00fchrung eines unserer Teams. Wir sind eine globale, socially-led creative Agency, mit konkurrenzlosem Know-how im Bereich der sozialen Medien. Mit \u00fcber 1.300 Mitarbeiter*innen in 19 B\u00fcros auf der ganzen Welt bieten wir unseren Kund*innen eine globale Perspektive in einer Zeit, in der die sozialen",
+   "first_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
