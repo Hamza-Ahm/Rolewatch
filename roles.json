@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-19 12:58 UTC",
- "scanned": 3795,
+ "updated": "2026-12-20 13:04 UTC",
+ "scanned": 3742,
  "roles": [
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-content-marketing-manager-salesloft-1138967",
-   "title": "Content Marketing Manager",
-   "company": "Salesloft",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
-   "score": 71,
-   "matched": [
-    "brand voice",
-    "copywriting",
-    "concept",
-    "editorial",
-    "seo",
-    "aeo",
-    "web copy",
-    "blog",
-    "ad copy",
-    "conversion",
-    "email",
-    "cms"
-   ],
-   "years": 5,
-   "summary": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. We\u00e2\u0080\u0099re building the industry\u00e2\u0080\u0099s first Predictive Revenue Syste",
-   "first_seen": "2026-12-16",
-   "is_new": false
-  },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
    "title": "Senior Copywriter",
@@ -234,29 +208,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-isaraerospace-director-marketing-branding-parsdorf-bavaria-175854",
-   "title": "Director Marketing & Branding (f/m/d)",
-   "company": "isaraerospace",
-   "location": "Parsdorf, Bavaria",
-   "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/director-marketing-branding-parsdorf-bavaria-175854",
-   "score": 39,
-   "matched": [
-    "positioning",
-    "brand strategy",
-    "messaging framework",
-    "brand architecture",
-    "go-to-market",
-    "launch",
-    "brief",
-    "b2b",
-    "10+ years"
-   ],
-   "years": 10,
-   "summary": "<p><strong>Mission Brief </strong></p> <p><span data-contrast=\"auto\">Isar Aerospace is entering an exciting new growth phase, advancing to the delivery of commercial launch services for institutional, governmental, and commercial customers worldwide.</span><span data-ccp-props=\"{}\"> </span></p> <p><span data-contrast=\"auto\">We are seeking a strategic and hands-on </span><strong><span data-contrast",
-   "first_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-7895373",
    "title": "Senior B2B Content Marketing Manager, Global",
    "company": "adyen",
@@ -327,7 +278,7 @@
    "years": null,
    "summary": "<h2><strong>Job Description</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that <strong>creative is now the single largest performance lever on Meta</strong>. Andromeda rewards conceptually distinct creatives \u2014 not variations \u2014 and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow. </p> <p>This role owns the up",
    "first_seen": "2026-12-19",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-backmarket-1a51a66b-f0b4-41c4-a293-071751938f55",
@@ -372,29 +323,6 @@
    "summary": "Job Description At H&M Creative Studios, we develop and deliver H&M\u2019s customer-facing brand and content experiences globally. Bringing together strategists, creatives, designers, creators, producers and specialists, we are responsible for H&M\u2019s global campaigns, editorial storytelling, creator marketing, organic social channels, e-commerce content, brand design and physical brand experiences. Toge",
    "first_seen": "2026-11-23",
    "is_new": false
-  },
-  {
-   "id": "https-jobicy-com-jobs-156148-content-marketing-lead-insights",
-   "title": "Content Marketing Lead, Insights",
-   "company": "TRM Labs",
-   "location": "UK, USA",
-   "url": "https://jobicy.com/jobs/156148-content-marketing-lead-insights",
-   "score": 33,
-   "matched": [
-    "concept",
-    "editorial",
-    "storytelling",
-    "narrative",
-    "seo",
-    "geo",
-    "blog",
-    "ai",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM Labs is building the c",
-   "first_seen": "2026-12-19",
-   "is_new": true
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-creative-strategy-manager-performyard-1139035",
@@ -443,28 +371,6 @@
    "is_new": false
   },
   {
-   "id": "https-jobicy-com-jobs-163171-lead-creative-motion-design",
-   "title": "Lead Creative (Motion Design)",
-   "company": "Superside",
-   "location": "LATAM",
-   "url": "https://jobicy.com/jobs/163171-lead-creative-motion-design",
-   "score": 31,
-   "matched": [
-    "creative direction",
-    "creative strategy",
-    "creative lead",
-    "ai",
-    "mentor",
-    "agency",
-    "in-house",
-    "6+ years"
-   ],
-   "years": 6,
-   "summary": "Superside is looking for a Lead Creative (Motion Design) to push the boundaries of what\u2019s possible in motion and animation. In this role, you\u2019ll lead a global team of top-tier creatives, delivering world-class motion graphics, digital ads, explainer videos, promos, animated presentations, and more. You\u2019ll shape creative strategy, inspire your team, and partner with leading global brands to deliver",
-   "first_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -504,7 +410,7 @@
    "years": null,
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/7fb5324a-5311-4749-939e-79f25f4f2401/new keyart (3).jpeg] WE MAKE GAMES THAT MILLIONS OF PEOPLE PLAY EVERY DAY, AND WE WANT THEM TO HAVE AN EVEN BIGGER PLACE IN POP CULTURE. YOU\u2019LL LEAD GLOBAL CONSUMER PR ACROSS OUR GAMES, PARTNERING WITH OUR GAME MARKETING LEADS LIKE A TRUSTED INTERNAL AGENCY WHILE BUILDING A LO",
    "first_seen": "2026-12-19",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31758773",
@@ -608,46 +514,25 @@
    "years": null,
    "summary": "We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting link \u00f0\u009f\u008c\u008e About garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and in",
    "first_seen": "2026-12-19",
-   "is_new": true
+   "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-wundermanthompson-senior-copywriter-london-19948",
-   "title": "Senior Copywriter",
-   "company": "Wundermanthompson",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/wundermanthompson/senior-copywriter-london-19948",
-   "score": 21,
-   "matched": [
-    "copywriting",
-    "copywriter",
-    "storytelling"
-   ],
-   "years": null,
-   "summary": "<div class=\"content-intro\"><h3><strong>Who We Are</strong></h3> <p>VML is a global creative company that combines brand experience, customer experience, and commerce to create connected brands that drive growth. Guided by a <strong>Human First</strong> philosophy, VML is known for its innovative work for brands and consistently ranks among the world\u2019s leading creative companies, including the WARC",
-   "first_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-panel-content-manager-m3usa-1139013",
-   "title": "Panel Content Manager",
-   "company": "M3USA",
-   "location": "UK Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013",
+   "id": "https-www-arbeitnow-com-jobs-companies-almedia-pr-and-brand-manager-berlin-71610",
+   "title": "PR and Brand Manager",
+   "company": "Almedia",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
    "score": 20,
    "matched": [
-    "brand guidelines",
-    "editorial",
-    "storytelling",
-    "seo",
-    "email",
-    "stakeholder",
-    "- keyword research",
-    "- asks only 3 years"
+    "public relations",
+    "agency management",
+    "agency",
+    "b2b"
    ],
-   "years": 3,
-   "summary": "Company Description About M3: \u00c2 A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 I",
-   "first_seen": "2026-12-16",
-   "is_new": false
+   "years": null,
+   "summary": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany\u2019s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast. We\u2019re looking for a sharp, hands-on and story-driven PR and Brand Manager who will own how the world sees Almedia, from the press to the p",
+   "first_seen": "2026-12-20",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -686,26 +571,6 @@
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-we-are-social-1-creative-director-concept-automotive-munich-101198",
-   "title": "Creative Director Concept Automotive (m/w/d)",
-   "company": "We Are Social 1",
-   "location": "Munich, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/we-are-social-1/creative-director-concept-automotive-munich-101198",
-   "score": 17,
-   "matched": [
-    "concept",
-    "storytelling",
-    "agency",
-    "b2b",
-    "tiktok",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "Wir suchen am Standort M\u00fcnchen nach einem/r Creative Director Concept Automotive (m/w/d) zur kreativen F\u00fchrung eines unserer Teams. Wir sind eine globale, socially-led creative Agency, mit konkurrenzlosem Know-how im Bereich der sozialen Medien. Mit \u00fcber 1.300 Mitarbeiter*innen in 19 B\u00fcros auf der ganzen Welt bieten wir unseren Kund*innen eine globale Perspektive in einer Zeit, in der die sozialen",
-   "first_seen": "2026-12-19",
-   "is_new": true
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
