@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 13:04 UTC",
- "scanned": 3742,
+ "updated": "2026-12-21 16:41 UTC",
+ "scanned": 3749,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,32 +55,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -104,6 +78,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -325,31 +325,6 @@
    "is_new": false
   },
   {
-   "id": "https-remoteok-com-remote-jobs-remote-creative-strategy-manager-performyard-1139035",
-   "title": "Creative Strategy Manager",
-   "company": "PerformYard",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-creative-strategy-manager-performyard-1139035",
-   "score": 32,
-   "matched": [
-    "copywriting",
-    "creative strategy",
-    "storytelling",
-    "ad copy",
-    "launch",
-    "ai",
-    "briefing",
-    "agency",
-    "in-house",
-    "b2b",
-    "- asks only 2 years"
-   ],
-   "years": 2,
-   "summary": "Do you love finding the hook that makes a scroll stop? Do you watch other brands' ads to figure out why they work? Want to own creative for a growing SaaS company's paid channels? Read on. PerformYard is a profitable, growth-stage B2B SaaS company transforming how organizations manage and measure employee performance. Our AI-enabled platform is widely adopted for its customizable performance proce",
-   "first_seen": "2026-12-17",
-   "is_new": false
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31763912",
    "title": "Creative Strategist, Campaign",
    "company": "H & M Hennes & Mauritz GBC AB",
@@ -410,27 +385,6 @@
    "years": null,
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/7fb5324a-5311-4749-939e-79f25f4f2401/new keyart (3).jpeg] WE MAKE GAMES THAT MILLIONS OF PEOPLE PLAY EVERY DAY, AND WE WANT THEM TO HAVE AN EVEN BIGGER PLACE IN POP CULTURE. YOU\u2019LL LEAD GLOBAL CONSUMER PR ACROSS OUR GAMES, PARTNERING WITH OUR GAME MARKETING LEADS LIKE A TRUSTED INTERNAL AGENCY WHILE BUILDING A LO",
    "first_seen": "2026-12-19",
-   "is_new": false
-  },
-  {
-   "id": "https-arbetsformedlingen-se-platsbanken-annonser-31758773",
-   "title": "Art Director, Beauty - H&M Creative Studios",
-   "company": "H & M Hennes & Mauritz GBC AB",
-   "location": "Stockholm, Stockholms l\u00e4n",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31758773",
-   "score": 28,
-   "matched": [
-    "creative direction",
-    "creative lead",
-    "concept",
-    "editorial",
-    "storytelling",
-    "e-commerce",
-    "beauty"
-   ],
-   "years": null,
-   "summary": "Job Description WHAT YOU\u2019LL DO As an Art Director, Beauty, you\u2019ll be responsible for shaping inspiring and commercially relevant beauty content across Editorial, Category Inspiration, and Lookbook productions. Combining strong creative vision with deep beauty expertise, you\u2019ll lead concept development from idea through execution, ensuring every asset reflects the brand\u2019s visual identity and resona",
-   "first_seen": "2026-11-20",
    "is_new": false
   },
   {
@@ -532,7 +486,7 @@
    "years": null,
    "summary": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany\u2019s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast. We\u2019re looking for a sharp, hands-on and story-driven PR and Brand Manager who will own how the world sees Almedia, from the press to the p",
    "first_seen": "2026-12-20",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
