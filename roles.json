@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 16:41 UTC",
- "scanned": 3749,
+ "updated": "2026-12-22 14:49 UTC",
+ "scanned": 3639,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -471,24 +471,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-almedia-pr-and-brand-manager-berlin-71610",
-   "title": "PR and Brand Manager",
-   "company": "Almedia",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/almedia/pr-and-brand-manager-berlin-71610",
-   "score": 20,
-   "matched": [
-    "public relations",
-    "agency management",
-    "agency",
-    "b2b"
-   ],
-   "years": null,
-   "summary": "Our bar is high, and this is the best place for ambitious builders. Bootstrapped and profitable from day one, Almedia is Germany\u2019s fastest-growing company (FT1000). Join us as we build the global leader in rewards, at a $1bn+ revenue run rate and climbing fast. We\u2019re looking for a sharp, hands-on and story-driven PR and Brand Manager who will own how the world sees Almedia, from the press to the p",
-   "first_seen": "2026-12-20",
-   "is_new": false
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
    "title": "Internal Communications Lead",
    "company": "Lovable Labs Sweden AB",
@@ -544,6 +526,24 @@
    "summary": "Description Payplug est la solution de paiement fran\u00e7aise pens\u00e9e pour les commer\u00e7ants, e-commer\u00e7ants de toutes tailles et fintechs. Avec notre plateforme technologique de pointe, nos outils d\u00e9di\u00e9s \u00e0 la conversion et notre ma\u00eetrise unique de la cha\u00eene de paiement, nous vous invitons \u00e0 viser le meilleur, et plus encore. Payplug, c\u2019est une \u00e9quipe de 300 passionn\u00e9s d\u00e9di\u00e9s \u00e0 la r\u00e9alisation de vos plus ",
    "first_seen": "2026-11-20",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-com-jobs-companies-cesiumastro-lead-communications-architect-munich-germany-308656",
+   "title": "Lead Communications Architect",
+   "company": "CesiumAstro",
+   "location": "Munich, Germany",
+   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
+   "score": 16,
+   "matched": [
+    "concept",
+    "launch",
+    "mentor",
+    "12+ years"
+   ],
+   "years": 12,
+   "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are looking for hands-on, interactive, and autonomous work, CesiumAstro is the place fo",
+   "first_seen": "2026-12-22",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31823216",
