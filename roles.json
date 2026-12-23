@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 14:49 UTC",
- "scanned": 3639,
+ "updated": "2026-12-23 14:41 UTC",
+ "scanned": 3748,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,32 +55,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "New York, US, New York",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
    "title": "Communications Director, North America",
    "company": "celonis",
@@ -104,6 +78,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "New York, US, New York",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-05",
    "is_new": false
   },
   {
@@ -451,24 +451,23 @@
    "is_new": false
   },
   {
-   "id": "https-remoteok-com-remote-jobs-remote-head-of-marketing-communications-garden3d-1139114",
-   "title": "Head of Marketing & Communications",
-   "company": "garden3d",
-   "location": "Remote",
-   "url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
-   "score": 22,
+   "id": "https-www-arbeitnow-com-jobs-companies-b2venture-gmbh-brand-communications-manager-berlin-469267",
+   "title": "Brand & Communications Manager (m/f/d)",
+   "company": "b2venture GmbH",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/b2venture-gmbh/brand-communications-manager-berlin-469267",
+   "score": 20,
    "matched": [
+    "positioning",
     "editorial",
-    "narrative",
-    "ai",
+    "blog",
     "brief",
-    "tiktok",
-    "instagram"
+    "agency"
    ],
    "years": null,
-   "summary": "We are hiring a Head of Marketing & Communications to tell the garden3d story across the internet, from wherever in the world you happen to be. Original job posting link \u00f0\u009f\u008c\u008e About garden3d We are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cross platform apps. We share profit, open source everything, spin out new businesses, and in",
-   "first_seen": "2026-12-19",
-   "is_new": false
+   "summary": "Help shape how b2venture is seen, understood and experienced by founders, investors and the wider tech ecosystem. We are looking for someone who combines strong writing and PR skills with an understanding of brand, a good eye for design and ideas for contemporary content formats. You will work closely with our Platform team to develop b2venture\u2019s positioning and communication, while taking ownersh",
+   "first_seen": "2026-12-23",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -509,6 +508,24 @@
    "is_new": false
   },
   {
+   "id": "https-jobicy-com-jobs-170781-engineering-manager-i-creatives-ai",
+   "title": "Engineering Manager I, Creatives AI",
+   "company": "StackAdapt",
+   "location": "Canada, USA",
+   "url": "https://jobicy.com/jobs/170781-engineering-manager-i-creatives-ai",
+   "score": 17,
+   "matched": [
+    "campaign",
+    "ai",
+    "mentor",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orch",
+   "first_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
    "title": "Communication Lead - CDD",
    "company": "payplug",
@@ -526,24 +543,6 @@
    "summary": "Description Payplug est la solution de paiement fran\u00e7aise pens\u00e9e pour les commer\u00e7ants, e-commer\u00e7ants de toutes tailles et fintechs. Avec notre plateforme technologique de pointe, nos outils d\u00e9di\u00e9s \u00e0 la conversion et notre ma\u00eetrise unique de la cha\u00eene de paiement, nous vous invitons \u00e0 viser le meilleur, et plus encore. Payplug, c\u2019est une \u00e9quipe de 300 passionn\u00e9s d\u00e9di\u00e9s \u00e0 la r\u00e9alisation de vos plus ",
    "first_seen": "2026-11-20",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-cesiumastro-lead-communications-architect-munich-germany-308656",
-   "title": "Lead Communications Architect",
-   "company": "CesiumAstro",
-   "location": "Munich, Germany",
-   "url": "https://www.arbeitnow.com/jobs/companies/cesiumastro/lead-communications-architect-munich-germany-308656",
-   "score": 16,
-   "matched": [
-    "concept",
-    "launch",
-    "mentor",
-    "12+ years"
-   ],
-   "years": 12,
-   "summary": "At CesiumAstro , we are developers and pioneers of out-of-the-box communication systems for satellites, UAVs, launch vehicles, and other space and airborne platforms. We take pride in our dynamic and cross-functional work environment, which allows us to learn, develop, and engage across our organization. If you are looking for hands-on, interactive, and autonomous work, CesiumAstro is the place fo",
-   "first_seen": "2026-12-22",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31823216",
