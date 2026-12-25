@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 14:41 UTC",
- "scanned": 3729,
+ "updated": "2026-12-25 14:33 UTC",
+ "scanned": 3714,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,6 +55,58 @@
    "is_new": false
   },
   {
+   "id": "https-remoteok-com-remote-jobs-remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+   "title": "Manager - Casino Brand Marketing",
+   "company": "Hard Rock Digital",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
+   "score": 50,
+   "matched": [
+    "positioning",
+    "brand strategy",
+    "messaging frameworks",
+    "tone of voice",
+    "storytelling",
+    "global brand",
+    "campaign",
+    "go-to-market",
+    "launch",
+    "agency",
+    "- roas",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're customer-obsessed \u00e2\u0080\u0094 we care about each customer interaction, experience, behavior, a",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-iwoca-performance-creative-strategist-london-468423",
+   "title": "Performance Creative Strategist",
+   "company": "iwoca",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/performance-creative-strategist-london-468423",
+   "score": 49,
+   "matched": [
+    "positioning",
+    "head of brand",
+    "creative direction",
+    "concept",
+    "landing page",
+    "conversion",
+    "ai",
+    "brand team",
+    "briefing",
+    "brief",
+    "in-house",
+    "stakeholder"
+   ],
+   "years": null,
+   "summary": "The company Small businesses move fast. Opportunities often don\u2019t wait, and cash flow pressures can appear overnight. To keep going, and growing, SMEs need finance that\u2019s as flexible and responsive as they are. That's why we built iwoca. Our smart technology, data science and five-star customer service ensures business owners can act with the speed, confidence and control they need, exactly when i",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
    "id": "https-www-arbeitnow-com-jobs-companies-yepoda-senior-concept-creative-berlin-205252",
    "title": "Senior Concept Creative (m/f/d)",
    "company": "Yepoda",
@@ -78,7 +130,7 @@
    "years": 5,
    "summary": "We\u2019re looking for a creative storyteller to join our Brand Team: someone who comes up with big ideas and knows exactly how to communicate them. About Yepoda Clean K-Beauty Innovation. No compromises. Yepoda is a clean K-Beauty brand that actually proves it works. We make Korean skincare without any of the compromises. Everything is clinically tested, 100% vegan, and formulated above EU standards. ",
    "first_seen": "2026-12-24",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
@@ -182,6 +234,32 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-zoominfo-seo-content-writer-london-62361",
+   "title": "SEO Content Writer",
+   "company": "Zoominfo",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/seo-content-writer-london-62361",
+   "score": 40,
+   "matched": [
+    "tone of voice",
+    "copywriting",
+    "editorial",
+    "storytelling",
+    "narrative",
+    "seo",
+    "blog",
+    "cms",
+    "go-to-market",
+    "ai",
+    "brief",
+    "b2b"
+   ],
+   "years": 2,
+   "summary": "<div class=\"content-intro\"><p>ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You\u2019ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won\u2019t just contribute. You\u2019ll make things happen fast.</p></div><p> </p> <p>At Zo",
+   "first_seen": "2026-12-25",
+   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -329,6 +407,92 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-global-reporting-initiative-director-of-development-and-communications-amsterdam-4",
+   "title": "Director of Development and Communications",
+   "company": "Global Reporting Initiative",
+   "location": "Amsterdam, Noord-Holland, Netherlands",
+   "url": "https://www.arbeitnow.nl/jobs/companies/global-reporting-initiative/director-of-development-and-communications-amsterdam-484277",
+   "score": 35,
+   "matched": [
+    "brand positioning",
+    "positioning",
+    "concept",
+    "storytelling",
+    "narrative",
+    "stakeholder",
+    "sustainability",
+    "10+ years"
+   ],
+   "years": 10,
+   "summary": "About GRI The Global Reporting Initiative (GRI) provides standards, services, tools, and training that empower organizations of all sizes to assess and report on their environmental, social, and economic impacts. We engage in a multi-stakeholder process to develop our standards, setting best practices for sustainability reporting. The GRI Standards are widely used around the world and contribute t",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
+   "id": "https-remoteok-com-remote-jobs-remote-creative-director-lattice-1139491",
+   "title": "Creative Director",
+   "company": "Lattice",
+   "location": "Worldwide",
+   "url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+   "score": 35,
+   "matched": [
+    "positioning",
+    "creative direction",
+    "concept",
+    "editorial",
+    "storytelling",
+    "ai",
+    "creative team",
+    "10+ years"
+   ],
+   "years": 10,
+   "summary": "This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life through distinctive brand identities, compelling storytelling, and exceptional creative experiences. You're equal parts creative visionary, storyteller, and hands-on builder, with a s",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
+   "id": "https-remoteok-com-remote-jobs-remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+   "title": "Sr. Intel Public Relations Specialist (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+   "score": 31,
+   "matched": [
+    "positioning",
+    "across markets",
+    "ai",
+    "public relations",
+    "thought leadership",
+    "briefing",
+    "7+ years"
+   ],
+   "years": 7,
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-nl-jobs-companies-polarsteps-team-lead-editorial-and-internationalization-amsterdam-206603",
+   "title": "Team Lead, Editorial and Internationalization",
+   "company": "Polarsteps",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/team-lead-editorial-and-internationalization-amsterdam-206603",
+   "score": 30,
+   "matched": [
+    "tone of voice",
+    "editorial",
+    "manifesto",
+    "localization",
+    "ai",
+    "mentor",
+    "stakeholder"
+   ],
+   "years": null,
+   "summary": "Looking for a new adventure? You\u2019ve come to the right place. We're an Amsterdam-based team of 100 (and counting) with 25+ nationalities amongst us! A varied bunch of \u201cCitizens of The World\u201d with a wide range of skills and hundreds of thousands of kilometers under our travel belts. And we have something important in common (other than our very well-worn passports): We want to change the way people ",
+   "first_seen": "2026-12-25",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -387,7 +551,7 @@
    "years": 10,
    "summary": "Company Description EVERSANA INTOUCH\u00c2\u00ae\u00e2\u0080\u00afis a global, full-service marketing agency network serving the life sciences industry, and is the first \u00e2\u0080\u0093 and only \u00e2\u0080\u0093 agency network to be part of a fully integrated commercialization platform through EVERSANA\u00c2\u00ae. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients.\u00c2 We get fired up when peo",
    "first_seen": "2026-12-24",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
@@ -433,27 +597,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-fr-jobs-companies-amo-brand-director-paris-261520",
-   "title": "Brand Director",
-   "company": "Amo",
-   "location": "Paris",
-   "url": "https://www.arbeitnow.fr/jobs/companies/amo/brand-director-paris-261520",
-   "score": 24,
-   "matched": [
-    "film",
-    "email",
-    "campaign",
-    "launch",
-    "brief",
-    "agency",
-    "in-house"
-   ],
-   "years": null,
-   "summary": "We're a group of friends building apps for friends, and we think friendship deserves a better place online. Our brand is how the world first meets that idea, usually in a three-second scroll, in a language that isn't ours, on a phone in a city we've never been to. We're looking for a Brand Lead who writes like a dream and ships like a machine. Someone who's run global campaigns at a top agency, kn",
-   "first_seen": "2026-12-24",
-   "is_new": true
-  },
-  {
    "id": "https-jobs-ashbyhq-com-getyourguide-d545328d-e9fc-4c5c-a920-c170f5d40d52",
    "title": "Content Design Manager",
    "company": "getyourguide",
@@ -471,25 +614,6 @@
    "years": 6,
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-b2venture-gmbh-brand-communications-manager-berlin-469267",
-   "title": "Brand & Communications Manager (m/f/d)",
-   "company": "b2venture GmbH",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/b2venture-gmbh/brand-communications-manager-berlin-469267",
-   "score": 20,
-   "matched": [
-    "positioning",
-    "editorial",
-    "blog",
-    "brief",
-    "agency"
-   ],
-   "years": null,
-   "summary": "Help shape how b2venture is seen, understood and experienced by founders, investors and the wider tech ecosystem. We are looking for someone who combines strong writing and PR skills with an understanding of brand, a good eye for design and ideas for contemporary content formats. You will work closely with our Platform team to develop b2venture\u2019s positioning and communication, while taking ownersh",
-   "first_seen": "2026-12-23",
    "is_new": false
   },
   {
@@ -585,6 +709,24 @@
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/38fc40dd-12b9-4ca9-8ba4-925f77673201/Stella_Brawl.png] FROM EXPLOSIVE ACTION TO COZY CASUAL, JOIN US TO MAKE IT ALL LOOK AS GOOD AS IT PLAYS. Supercell makes games for as many people as possible \u2013 games that are played for years and remembered forever. The Creative Studio's job is to make sure the world sees them",
    "first_seen": "2026-10-27",
    "is_new": false
+  },
+  {
+   "id": "https-himalayas-app-companies-launchmetrics-jobs-brand-insights-manager-7233805207-utm_source-api",
+   "title": "Brand Insights Manager",
+   "company": "Launchmetrics",
+   "location": "France, Italy, Spain, United Kingdom, United States",
+   "url": "https://himalayas.app/companies/launchmetrics/jobs/brand-insights-manager-7233805207?utm_source=api",
+   "score": 15,
+   "matched": [
+    "storytelling",
+    "ai",
+    "beauty",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "ABOUT THE ROLE The Brand Insights Manager will act as a strategic advisor to Launchmetrics ' customers, combining analytical expertise and deep industry knowledge to translate data into actionable insights and business recommendations. The role will support customers in understanding their brand performance, identifying opportunities and informing their marketing and communication strategies throu",
+   "first_seen": "2026-12-25",
+   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31788906",
