@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 14:33 UTC",
- "scanned": 3714,
+ "updated": "2026-12-26 13:59 UTC",
+ "scanned": 3710,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -78,84 +78,6 @@
    "years": 5,
    "summary": "What are we building? Hard Rock Digital is a fiercely focused team working to become the best online sportsbook, casino, and social gaming company in the world. We're building a deeply curious team with a passion for learning, operating, and building new products and technologies for millions of consumers. We're customer-obsessed \u00e2\u0080\u0094 we care about each customer interaction, experience, behavior, a",
    "first_seen": "2026-12-25",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-iwoca-performance-creative-strategist-london-468423",
-   "title": "Performance Creative Strategist",
-   "company": "iwoca",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/performance-creative-strategist-london-468423",
-   "score": 49,
-   "matched": [
-    "positioning",
-    "head of brand",
-    "creative direction",
-    "concept",
-    "landing page",
-    "conversion",
-    "ai",
-    "brand team",
-    "briefing",
-    "brief",
-    "in-house",
-    "stakeholder"
-   ],
-   "years": null,
-   "summary": "The company Small businesses move fast. Opportunities often don\u2019t wait, and cash flow pressures can appear overnight. To keep going, and growing, SMEs need finance that\u2019s as flexible and responsive as they are. That's why we built iwoca. Our smart technology, data science and five-star customer service ensures business owners can act with the speed, confidence and control they need, exactly when i",
-   "first_seen": "2026-12-25",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-yepoda-senior-concept-creative-berlin-205252",
-   "title": "Senior Concept Creative (m/f/d)",
-   "company": "Yepoda",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/yepoda/senior-concept-creative-berlin-205252",
-   "score": 48,
-   "matched": [
-    "own the brand",
-    "concept",
-    "across markets",
-    "launch copy",
-    "conversion",
-    "campaign",
-    "launch",
-    "brand team",
-    "agency",
-    "retail",
-    "beauty",
-    "sustainability"
-   ],
-   "years": 5,
-   "summary": "We\u2019re looking for a creative storyteller to join our Brand Team: someone who comes up with big ideas and knows exactly how to communicate them. About Yepoda Clean K-Beauty Innovation. No compromises. Yepoda is a clean K-Beauty brand that actually proves it works. We make Korean skincare without any of the compromises. Everything is clinically tested, 100% vegan, and formulated above EU standards. ",
-   "first_seen": "2026-12-24",
-   "is_new": false
-  },
-  {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -182,6 +104,32 @@
    "years": 8,
    "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
    "first_seen": "2026-12-05",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
+   "title": "Communications Director, North America",
+   "company": "celonis",
+   "location": "Remote, US, Washington DC",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "score": 45,
+   "matched": [
+    "sponsorship or relocation",
+    "positioning",
+    "editorial",
+    "narrative",
+    "localize",
+    "ai",
+    "corporate communications",
+    "thought leadership",
+    "agency",
+    "stakeholder",
+    "sustainability",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
+   "first_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -234,32 +182,6 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-zoominfo-seo-content-writer-london-62361",
-   "title": "SEO Content Writer",
-   "company": "Zoominfo",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/zoominfo/seo-content-writer-london-62361",
-   "score": 40,
-   "matched": [
-    "tone of voice",
-    "copywriting",
-    "editorial",
-    "storytelling",
-    "narrative",
-    "seo",
-    "blog",
-    "cms",
-    "go-to-market",
-    "ai",
-    "brief",
-    "b2b"
-   ],
-   "years": 2,
-   "summary": "<div class=\"content-intro\"><p>ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You\u2019ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won\u2019t just contribute. You\u2019ll make things happen fast.</p></div><p> </p> <p>At Zo",
-   "first_seen": "2026-12-25",
-   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -426,7 +348,7 @@
    "years": 10,
    "summary": "About GRI The Global Reporting Initiative (GRI) provides standards, services, tools, and training that empower organizations of all sizes to assess and report on their environmental, social, and economic impacts. We engage in a multi-stakeholder process to develop our standards, setting best practices for sustainability reporting. The GRI Standards are widely used around the world and contribute t",
    "first_seen": "2026-12-25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-creative-director-lattice-1139491",
@@ -448,7 +370,7 @@
    "years": 10,
    "summary": "This is Marketing at Lattice We're looking for a Creative Director to shape Lattice's creative vision and expression as we redefine business performance for a world of people and AI. You'll bring our strategy to life through distinctive brand identities, compelling storytelling, and exceptional creative experiences. You're equal parts creative visionary, storyteller, and hands-on builder, with a s",
    "first_seen": "2026-12-25",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-remoteok-com-remote-jobs-remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
@@ -469,6 +391,27 @@
    "years": 7,
    "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffi",
    "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-attio-communications-lead-london-201292",
+   "title": "Communications Lead",
+   "company": "Attio",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/communications-lead-london-201292",
+   "score": 30,
+   "matched": [
+    "positioning",
+    "editorial",
+    "storytelling",
+    "narrative",
+    "go-to-market",
+    "ai",
+    "internal communications"
+   ],
+   "years": null,
+   "summary": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of the world's best investors: GV (Google Ventures), Redpoint, Balderton, Point Nine, and 01A. We hire builders who thrive on complex technical c",
+   "first_seen": "2026-12-26",
    "is_new": true
   },
   {
@@ -490,6 +433,30 @@
    "years": null,
    "summary": "Looking for a new adventure? You\u2019ve come to the right place. We're an Amsterdam-based team of 100 (and counting) with 25+ nationalities amongst us! A varied bunch of \u201cCitizens of The World\u201d with a wide range of skills and hundreds of thousands of kilometers under our travel belts. And we have something important in common (other than our very well-worn passports): We want to change the way people ",
    "first_seen": "2026-12-25",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-mulberry-director-of-communications-kensington-office-london-165596",
+   "title": "Director of Communications",
+   "company": "Mulberry",
+   "location": "Kensington Office, London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/mulberry/director-of-communications-kensington-office-london-165596",
+   "score": 29,
+   "matched": [
+    "brand voice",
+    "editorial",
+    "global brand",
+    "launch",
+    "creative studio",
+    "agency",
+    "in-house",
+    "retail",
+    "sustainability",
+    "- merchandising"
+   ],
+   "years": null,
+   "summary": "Born in 1971, the roots of Mulberry are in Somerset, England. For more than fifty years, Mulberry has been a British lifestyle brand, internationally acclaimed for quality and design capturing the Mulberry Spirit. Sustainability has been part of the Mulberry ethos since the brand's inception, in recognition of our purpose-driven approach, in 2024 we proudly achieved B Corp Certification. Today, we",
+   "first_seen": "2026-12-26",
    "is_new": true
   },
   {
@@ -655,6 +622,43 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-athora-netherlands-senior-customer-communication-strategist-amsterdam-410768",
+   "title": "Senior Customer Communication Strategist",
+   "company": "Athora Netherlands",
+   "location": "Amsterdam, Noord-Holland, Nederland",
+   "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-customer-communication-strategist-amsterdam-410768",
+   "score": 18,
+   "matched": [
+    "tone of voice",
+    "storytelling",
+    "llm",
+    "ai"
+   ],
+   "years": null,
+   "summary": "Als Senior Customer Communication Strategist word je onderdeel van het Channel Experience team binnen Customer Experience & Marketing. Je rapporteert aan de Head of Customer Experience & Marketing en maakt deel uit van het kernteam. Samen werken we aan een herkenbare, relevante en consistente klantbeleving van Zwitserleven, over alle kanalen en customer journeys. Wat je over ons moet weten? Wij zi",
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-encord-research-communications-lead-physical-ai-london-454508",
+   "title": "Research Communications Lead, Physical AI",
+   "company": "Encord",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/encord/research-communications-lead-physical-ai-london-454508",
+   "score": 17,
+   "matched": [
+    "narrative",
+    "blog",
+    "launch",
+    "ai",
+    "agency"
+   ],
+   "years": null,
+   "summary": "About us We're solving AI's hardest problem: alignment. Encord is the data layer for Physical AI and enterprise, serving as core infrastructure for 300+ of the world's leading AI teams, including Woven by Toyota, Hitachi, Skydio, AbbVie and Dyna, Walden and Agility Robotics. From autonomous vehicles and robotics to sports and healthcare, we're solving AI's hardest problem: turning complex, real-wo",
+   "first_seen": "2026-12-26",
+   "is_new": true
+  },
+  {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
    "title": "Communication Lead - CDD",
    "company": "payplug",
@@ -709,24 +713,6 @@
    "summary": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/38fc40dd-12b9-4ca9-8ba4-925f77673201/Stella_Brawl.png] FROM EXPLOSIVE ACTION TO COZY CASUAL, JOIN US TO MAKE IT ALL LOOK AS GOOD AS IT PLAYS. Supercell makes games for as many people as possible \u2013 games that are played for years and remembered forever. The Creative Studio's job is to make sure the world sees them",
    "first_seen": "2026-10-27",
    "is_new": false
-  },
-  {
-   "id": "https-himalayas-app-companies-launchmetrics-jobs-brand-insights-manager-7233805207-utm_source-api",
-   "title": "Brand Insights Manager",
-   "company": "Launchmetrics",
-   "location": "France, Italy, Spain, United Kingdom, United States",
-   "url": "https://himalayas.app/companies/launchmetrics/jobs/brand-insights-manager-7233805207?utm_source=api",
-   "score": 15,
-   "matched": [
-    "storytelling",
-    "ai",
-    "beauty",
-    "5+ years"
-   ],
-   "years": 5,
-   "summary": "ABOUT THE ROLE The Brand Insights Manager will act as a strategic advisor to Launchmetrics ' customers, combining analytical expertise and deep industry knowledge to translate data into actionable insights and business recommendations. The role will support customers in understanding their brand performance, identifying opportunities and informing their marketing and communication strategies throu",
-   "first_seen": "2026-12-25",
-   "is_new": true
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31788906",
