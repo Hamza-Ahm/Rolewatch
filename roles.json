@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28 17:31 UTC",
- "scanned": 3688,
+ "updated": "2026-12-29 15:39 UTC",
+ "scanned": 3697,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -182,30 +182,6 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
-  },
-  {
-   "id": "https-jobicy-com-jobs-172433-communications-specialist-3",
-   "title": "Communications Specialist",
-   "company": "Twilio",
-   "location": "USA",
-   "url": "https://jobicy.com/jobs/172433-communications-specialist-3",
-   "score": 39,
-   "matched": [
-    "storytelling",
-    "aeo",
-    "prompt",
-    "ai tool",
-    "ai",
-    "public relations",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "5+ years"
-   ],
-   "years": 5,
-   "summary": "Who we are At Twilio , we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you\u2019re par",
-   "first_seen": "2026-12-28",
-   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -438,7 +414,7 @@
    "years": null,
    "summary": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded ",
    "first_seen": "2026-12-28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-www-arbeitnow-nl-jobs-companies-polarsteps-team-lead-editorial-and-internationalization-amsterdam-206603",
@@ -479,7 +455,7 @@
    "years": null,
    "summary": "The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaboration and a clear focus on our customers, we develop high-performance, cost-effective and sustainable solutions for the energy supply of tomorrow. What sets us apart? We take responsibility, think entrepreneurially and are constantly evolving.",
    "first_seen": "2026-12-28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
@@ -524,6 +500,27 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-nl-jobs-companies-oktoberagency-email-copywriter-remote-eu-amsterdam-411282",
+   "title": "Email Copywriter | Remote EU",
+   "company": "Oktoberagency",
+   "location": "Amsterdam",
+   "url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-remote-eu-amsterdam-411282",
+   "score": 28,
+   "matched": [
+    "copywriting",
+    "copywriter",
+    "email",
+    "campaign",
+    "brief",
+    "agency",
+    "e-commerce"
+   ],
+   "years": null,
+   "summary": "We're one of the fastest-growing Shopify retention agencies in the space, and the brands we work with love us for it. Our team is small, sharp and obsessed with turning one-time buyers into loyal customers. Now we're building the next generation of retention copywriters from the ground up. This is your way in. This is a full-time, copywriting role focused on email retention. Expect a steep learnin",
+   "first_seen": "2026-12-29",
+   "is_new": true
+  },
+  {
    "id": "https-remoteok-com-remote-jobs-remote-associate-creative-director-market-access-eversana-1139422",
    "title": "Associate Creative Director, Market Access",
    "company": "EVERSANA",
@@ -560,7 +557,7 @@
    "years": null,
    "summary": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re ",
    "first_seen": "2026-12-28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
@@ -645,7 +642,7 @@
    "years": null,
    "summary": "About Qunomedical Help Us Put Patients First and Enhance Healthcare Provider Efficiency at Qunomedical Why Join Us? At Qunomedical, we\u2019re transforming healthcare by placing patients at the heart of everything we do. Founded by Dr. Sophie, we operate: Qunomedical Marketplace : Connecting patients with the right healthcare providers, making quality care accessible to everyone. QunoSuite for Healthca",
    "first_seen": "2026-12-28",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31491517",
@@ -721,6 +718,24 @@
    "years": null,
    "summary": "Als Creative Lead Organic Social f\u00fchrst du unsere Kan\u00e4le Instagram, YouTube, TikTok und Facebook kreativ an: Du entwickelst Formate mit Steffen, machst unsere Marke auf den ersten Blick erkennbar und packst selbst mit an, mit dem Handy in der Hand genauso wie im Gespr\u00e4ch mit Steffen. Wir suchen jemanden mit Ideen, die mehr k\u00f6nnen als Reichweite, und mit dem Blick daf\u00fcr, was uns wirklich weiterbrin",
    "first_seen": "2026-12-28",
+   "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-ch-jobs-companies-scholarrock-associate-director-medical-communications-emea-zug-429699",
+   "title": "Associate Director, Medical Communications, EMEA",
+   "company": "Scholarrock",
+   "location": "Zug",
+   "url": "https://www.arbeitnow.ch/jobs/companies/scholarrock/associate-director-medical-communications-emea-zug-429699",
+   "score": 17,
+   "matched": [
+    "narrative",
+    "localization",
+    "stakeholder",
+    "5+ years"
+   ],
+   "years": 5,
+   "summary": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global leader in myostatin biology, a field focused on proteins that regulate muscle mass, the biopharmaceutical company is named for the visual resemblance of a scholar rock to protein st",
+   "first_seen": "2026-12-29",
    "is_new": true
   },
   {
