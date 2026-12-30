@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 15:39 UTC",
- "scanned": 3697,
+ "updated": "2026-12-30 14:55 UTC",
+ "scanned": 3564,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -81,58 +81,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8227050003-gh_jid-8227050003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "Remote, US, Washington DC",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
-   "id": "https-job-boards-greenhouse-io-celonis-jobs-8225264003-gh_jid-8225264003",
-   "title": "Communications Director, North America",
-   "company": "celonis",
-   "location": "New York, US, New York",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225264003?gh_jid=8225264003",
-   "score": 45,
-   "matched": [
-    "sponsorship or relocation",
-    "positioning",
-    "editorial",
-    "narrative",
-    "localize",
-    "ai",
-    "corporate communications",
-    "thought leadership",
-    "agency",
-    "stakeholder",
-    "sustainability",
-    "8+ years"
-   ],
-   "years": 8,
-   "summary": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global e",
-   "first_seen": "2026-12-05",
-   "is_new": false
-  },
-  {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31849271",
    "title": "Senior Copywriter",
    "company": "Legora AB",
@@ -159,6 +107,32 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-adjoe-head-of-content-pr-hamburg-178024",
+   "title": "Head of Content & PR",
+   "company": "adjoe",
+   "location": "Hamburg",
+   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/head-of-content-pr-hamburg-178024",
+   "score": 43,
+   "matched": [
+    "sponsorship or relocation",
+    "editorial",
+    "narrative",
+    "seo",
+    "geo",
+    "blog",
+    "ai",
+    "thought leadership",
+    "mentor",
+    "agency",
+    "b2b",
+    "8+ years"
+   ],
+   "years": 8,
+   "summary": "adjoe is a global tech company shaping the next chapter of the app economy. Our technology enables businesses to acquire valuable users, unlock new revenue streams, and build stronger relationships with their audiences by creating experiences people actively choose to engage with. We reach 880 million mobile users worldwide and are trusted by 450+ leading apps and digital brands. Headquartered in ",
+   "first_seen": "2026-12-30",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
    "title": "Sr. Copywriter - Kraken Pro",
    "company": "kraken.com",
@@ -182,6 +156,30 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
+  },
+  {
+   "id": "https-himalayas-app-companies-atticus-advisory-solutions-inc-jobs-content-lead-utm_source-api",
+   "title": "Content Lead",
+   "company": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "url": "https://himalayas.app/companies/atticus-advisory-solutions-inc/jobs/content-lead?utm_source=api",
+   "score": 41,
+   "matched": [
+    "brand strategy",
+    "brand voice",
+    "brand guidelines",
+    "editorial",
+    "seo",
+    "landing page",
+    "ad copy",
+    "conversion",
+    "ai",
+    "brief"
+   ],
+   "years": null,
+   "summary": "Work Arrangement / Work Shift: Day Shift (w/ flexibility) Role Overview: Owns the organic content strategy end to end: what we publish, why, and how it performs. Acts as the bridge between the technical SEO consultant, the PPC and PR owners, and the writers. What You\u2019ll Be Doing: Conduct keyword, search intent and SERP research across the funnel; recommend what to create, update or retire based on",
+   "first_seen": "2026-12-30",
+   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -329,28 +327,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-global-reporting-initiative-director-of-development-and-communications-amsterdam-4",
-   "title": "Director of Development and Communications",
-   "company": "Global Reporting Initiative",
-   "location": "Amsterdam, Noord-Holland, Netherlands",
-   "url": "https://www.arbeitnow.nl/jobs/companies/global-reporting-initiative/director-of-development-and-communications-amsterdam-484277",
-   "score": 35,
-   "matched": [
-    "brand positioning",
-    "positioning",
-    "concept",
-    "storytelling",
-    "narrative",
-    "stakeholder",
-    "sustainability",
-    "10+ years"
-   ],
-   "years": 10,
-   "summary": "About GRI The Global Reporting Initiative (GRI) provides standards, services, tools, and training that empower organizations of all sizes to assess and report on their environmental, social, and economic impacts. We engage in a multi-stakeholder process to develop our standards, setting best practices for sustainability reporting. The GRI Standards are widely used around the world and contribute t",
-   "first_seen": "2026-12-25",
-   "is_new": false
-  },
-  {
    "id": "https-remoteok-com-remote-jobs-remote-creative-director-lattice-1139491",
    "title": "Creative Director",
    "company": "Lattice",
@@ -394,29 +370,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-co-uk-jobs-companies-omnea-comms-manager-london-245510",
-   "title": "Comms Manager",
-   "company": "Omnea",
-   "location": "London",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/comms-manager-london-245510",
-   "score": 31,
-   "matched": [
-    "narrative",
-    "localised",
-    "geo",
-    "ai",
-    "press release",
-    "agency",
-    "in-house",
-    "b2b",
-    "fintech"
-   ],
-   "years": null,
-   "summary": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route approvals, onboard suppliers, flag risk and track every renewal, while anyone in the business can ask a question and get an answer grounded ",
-   "first_seen": "2026-12-28",
-   "is_new": false
-  },
-  {
    "id": "https-www-arbeitnow-nl-jobs-companies-polarsteps-team-lead-editorial-and-internationalization-amsterdam-206603",
    "title": "Team Lead, Editorial and Internationalization",
    "company": "Polarsteps",
@@ -435,26 +388,6 @@
    "years": null,
    "summary": "Looking for a new adventure? You\u2019ve come to the right place. We're an Amsterdam-based team of 100 (and counting) with 25+ nationalities amongst us! A varied bunch of \u201cCitizens of The World\u201d with a wide range of skills and hundreds of thousands of kilometers under our travel belts. And we have something important in common (other than our very well-worn passports): We want to change the way people ",
    "first_seen": "2026-12-25",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-bmz-battery-solutions-gmbh-global-communications-manager-karlstein-am-main-41421",
-   "title": "Global Communications Manager (m/f/d)",
-   "company": "BMZ Battery Solutions GmbH",
-   "location": "Karlstein am Main",
-   "url": "https://www.arbeitnow.com/jobs/companies/bmz-battery-solutions-gmbh/global-communications-manager-karlstein-am-main-41421",
-   "score": 29,
-   "matched": [
-    "positioning",
-    "editorial",
-    "seo",
-    "search engine",
-    "public relations",
-    "corporate communications"
-   ],
-   "years": null,
-   "summary": "The BMZ Group specialises in innovative, bespoke battery systems and energy storage solutions. Drawing on our technological expertise, international collaboration and a clear focus on our customers, we develop high-performance, cost-effective and sustainable solutions for the energy supply of tomorrow. What sets us apart? We take responsibility, think entrepreneurially and are constantly evolving.",
-   "first_seen": "2026-12-28",
    "is_new": false
   },
   {
@@ -518,6 +451,53 @@
    "years": null,
    "summary": "We're one of the fastest-growing Shopify retention agencies in the space, and the brands we work with love us for it. Our team is small, sharp and obsessed with turning one-time buyers into loyal customers. Now we're building the next generation of retention copywriters from the ground up. This is your way in. This is a full-time, copywriting role focused on email retention. Expect a steep learnin",
    "first_seen": "2026-12-29",
+   "is_new": false
+  },
+  {
+   "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
+   "title": "Content Writer, Global",
+   "company": "adyen",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8242353",
+   "score": 27,
+   "matched": [
+    "long-form",
+    "storytelling",
+    "seo",
+    "thought leadership",
+    "brief",
+    "b2b",
+    "fintech",
+    "6+ years"
+   ],
+   "years": 6,
+   "summary": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. </span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment",
+   "first_seen": "2026-12-04",
+   "is_new": false
+  },
+  {
+   "id": "https-himalayas-app-companies-atticus-advisory-solutions-inc-jobs-marketing-campaign-manager-utm_source-api",
+   "title": "Marketing Campaign Manager",
+   "company": "Atticus Advisory Solutions Inc.",
+   "location": "Philippines",
+   "url": "https://himalayas.app/companies/atticus-advisory-solutions-inc/jobs/marketing-campaign-manager?utm_source=api",
+   "score": 26,
+   "matched": [
+    "copywriting",
+    "copywriter",
+    "landing page",
+    "ad copy",
+    "conversion",
+    "campaign",
+    "b2b",
+    "- attribution",
+    "- roas",
+    "- keyword research",
+    "4+ years"
+   ],
+   "years": 4,
+   "summary": "You are the \"Tactician of Intent,\" responsible for managing the paid media budget to ensure Atticus and Stockton10 capture high-value prospects at the exact moment of search. Your day-to-day involves architecting complex search and social campaigns, ruthlessly optimizing for Cost Per Acquisition (CPA), and ensuring our \"Global War Salvo\" campaigns dominate the digital landscape. This role operates",
+   "first_seen": "2026-12-30",
    "is_new": true
   },
   {
@@ -560,27 +540,6 @@
    "is_new": false
   },
   {
-   "id": "https-job-boards-greenhouse-io-adyen-jobs-8242353",
-   "title": "Content Writer, Global",
-   "company": "adyen",
-   "location": "Amsterdam",
-   "url": "https://job-boards.greenhouse.io/adyen/jobs/8242353",
-   "score": 25,
-   "matched": [
-    "long-form",
-    "storytelling",
-    "seo",
-    "thought leadership",
-    "brief",
-    "b2b",
-    "6+ years"
-   ],
-   "years": 6,
-   "summary": "<p><strong>This is Adyen</strong></p> <p><span style=\"font-weight: 400;\">Adyen provides payments, data, and financial products in a single solution for customers like Meta, Uber, H&amp;M, and Microsoft - making us the financial technology platform of choice. At Adyen, everything we do is engineered for ambition. </span></p> <p><span style=\"font-weight: 400;\">For our teams, we create an environment",
-   "first_seen": "2026-12-04",
-   "is_new": false
-  },
-  {
    "id": "https-job-boards-greenhouse-io-wolt-jobs-8497839",
    "title": "Marketing Manager, Paid & Brand Channels",
    "company": "wolt",
@@ -620,28 +579,6 @@
    "years": 6,
    "summary": "CHANGE THE WAY THE WORLD TRAVELS Join the GetYourGuide journey to connect people with unforgettable travel experiences around the world. Millions look to us for unique activities they can trust, and it\u2019s all powered by our commitment to make every single journey extraordinary - including yours. Ready to unlock your potential with a community of fellow explorers? Find your next role at our Berlin H",
    "first_seen": "2026-11-16",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-com-jobs-companies-qunomedical-ai-marketing-campaign-manager-berlin-469199",
-   "title": "AI Marketing Campaign Manager (m/f/d)",
-   "company": "Qunomedical",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/qunomedical/ai-marketing-campaign-manager-berlin-469199",
-   "score": 22,
-   "matched": [
-    "campaign management",
-    "landing page",
-    "ad copy",
-    "conversion",
-    "campaign",
-    "launch",
-    "ai",
-    "- ads manager"
-   ],
-   "years": null,
-   "summary": "About Qunomedical Help Us Put Patients First and Enhance Healthcare Provider Efficiency at Qunomedical Why Join Us? At Qunomedical, we\u2019re transforming healthcare by placing patients at the heart of everything we do. Founded by Dr. Sophie, we operate: Qunomedical Marketplace : Connecting patients with the right healthcare providers, making quality care accessible to everyone. QunoSuite for Healthca",
-   "first_seen": "2026-12-28",
    "is_new": false
   },
   {
@@ -701,26 +638,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-hensslers-schnelle-nummer-gmbh-creative-lead-organic-social-hamburg-92269",
-   "title": "Creative Lead Organic Social (m/w/d)",
-   "company": "Hensslers Schnelle Nummer GmbH",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/hensslers-schnelle-nummer-gmbh/creative-lead-organic-social-hamburg-92269",
-   "score": 17,
-   "matched": [
-    "creative lead",
-    "e-commerce",
-    "d2c",
-    "food",
-    "tiktok",
-    "instagram"
-   ],
-   "years": null,
-   "summary": "Als Creative Lead Organic Social f\u00fchrst du unsere Kan\u00e4le Instagram, YouTube, TikTok und Facebook kreativ an: Du entwickelst Formate mit Steffen, machst unsere Marke auf den ersten Blick erkennbar und packst selbst mit an, mit dem Handy in der Hand genauso wie im Gespr\u00e4ch mit Steffen. Wir suchen jemanden mit Ideen, die mehr k\u00f6nnen als Reichweite, und mit dem Blick daf\u00fcr, was uns wirklich weiterbrin",
-   "first_seen": "2026-12-28",
-   "is_new": false
-  },
-  {
    "id": "https-www-arbeitnow-ch-jobs-companies-scholarrock-associate-director-medical-communications-emea-zug-429699",
    "title": "Associate Director, Medical Communications, EMEA",
    "company": "Scholarrock",
@@ -736,7 +653,7 @@
    "years": 5,
    "summary": "Scholar Rock is delivering muscle-targeted breakthroughs to transform the treatment of spinal muscular atrophy (SMA) and other rare neuromuscular diseases where muscle atrophy remains a critical unmet need. As a global leader in myostatin biology, a field focused on proteins that regulate muscle mass, the biopharmaceutical company is named for the visual resemblance of a scholar rock to protein st",
    "first_seen": "2026-12-29",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-payplug-teamtailor-com-jobs-8759867-communication-lead-cdd",
