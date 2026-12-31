@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30 14:55 UTC",
- "scanned": 3564,
+ "updated": "2026-12-31 15:06 UTC",
+ "scanned": 3665,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -130,7 +130,7 @@
    "years": 8,
    "summary": "adjoe is a global tech company shaping the next chapter of the app economy. Our technology enables businesses to acquire valuable users, unlock new revenue streams, and build stronger relationships with their audiences by creating experiences people actively choose to engage with. We reach 880 million mobile users worldwide and are trusted by 450+ leading apps and digital brands. Headquartered in ",
    "first_seen": "2026-12-30",
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
@@ -156,30 +156,6 @@
    "summary": "BUILDING THE FUTURE OF OPEN FINANCE Payward - the parent company behind Kraken, NinjaTrader, Breakout, xStocks, Payward Services and CF Benchmarks - has spent the last 15 years building one of the most modern and globally accessible financial infrastructure platforms in the industry, built to advance an open, global financial system. THE TEAM Founded in 2011, Kraken is one of the world's longest-s",
    "first_seen": "2026-12-08",
    "is_new": false
-  },
-  {
-   "id": "https-himalayas-app-companies-atticus-advisory-solutions-inc-jobs-content-lead-utm_source-api",
-   "title": "Content Lead",
-   "company": "Atticus Advisory Solutions Inc.",
-   "location": "Philippines",
-   "url": "https://himalayas.app/companies/atticus-advisory-solutions-inc/jobs/content-lead?utm_source=api",
-   "score": 41,
-   "matched": [
-    "brand strategy",
-    "brand voice",
-    "brand guidelines",
-    "editorial",
-    "seo",
-    "landing page",
-    "ad copy",
-    "conversion",
-    "ai",
-    "brief"
-   ],
-   "years": null,
-   "summary": "Work Arrangement / Work Shift: Day Shift (w/ flexibility) Role Overview: Owns the organic content strategy end to end: what we publish, why, and how it performs. Acts as the bridge between the technical SEO consultant, the PPC and PR owners, and the writers. What You\u2019ll Be Doing: Conduct keyword, search intent and SERP research across the funnel; recommend what to create, update or retire based on",
-   "first_seen": "2026-12-30",
-   "is_new": true
   },
   {
    "id": "https-careers-hellofresh-com-global-en-job-8378461-gh_jid-8378461",
@@ -370,27 +346,6 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-nl-jobs-companies-polarsteps-team-lead-editorial-and-internationalization-amsterdam-206603",
-   "title": "Team Lead, Editorial and Internationalization",
-   "company": "Polarsteps",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/polarsteps/team-lead-editorial-and-internationalization-amsterdam-206603",
-   "score": 30,
-   "matched": [
-    "tone of voice",
-    "editorial",
-    "manifesto",
-    "localization",
-    "ai",
-    "mentor",
-    "stakeholder"
-   ],
-   "years": null,
-   "summary": "Looking for a new adventure? You\u2019ve come to the right place. We're an Amsterdam-based team of 100 (and counting) with 25+ nationalities amongst us! A varied bunch of \u201cCitizens of The World\u201d with a wide range of skills and hundreds of thousands of kilometers under our travel belts. And we have something important in common (other than our very well-worn passports): We want to change the way people ",
-   "first_seen": "2026-12-25",
-   "is_new": false
-  },
-  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -476,48 +431,23 @@
    "is_new": false
   },
   {
-   "id": "https-himalayas-app-companies-atticus-advisory-solutions-inc-jobs-marketing-campaign-manager-utm_source-api",
-   "title": "Marketing Campaign Manager",
-   "company": "Atticus Advisory Solutions Inc.",
-   "location": "Philippines",
-   "url": "https://himalayas.app/companies/atticus-advisory-solutions-inc/jobs/marketing-campaign-manager?utm_source=api",
+   "id": "https-www-arbeitnow-nl-jobs-companies-quantware-brand-content-manager-delft-464156",
+   "title": "Brand & Content Manager",
+   "company": "Quantware",
+   "location": "Delft",
+   "url": "https://www.arbeitnow.nl/jobs/companies/quantware/brand-content-manager-delft-464156",
    "score": 26,
    "matched": [
-    "copywriting",
-    "copywriter",
-    "landing page",
-    "ad copy",
-    "conversion",
-    "campaign",
-    "b2b",
-    "- attribution",
-    "- roas",
-    "- keyword research",
-    "4+ years"
+    "brand narrative",
+    "editorial",
+    "narrative",
+    "manifesto",
+    "campaign"
    ],
-   "years": 4,
-   "summary": "You are the \"Tactician of Intent,\" responsible for managing the paid media budget to ensure Atticus and Stockton10 capture high-value prospects at the exact moment of search. Your day-to-day involves architecting complex search and social campaigns, ruthlessly optimizing for Cost Per Acquisition (CPA), and ensuring our \"Global War Salvo\" campaigns dominate the digital landscape. This role operates",
-   "first_seen": "2026-12-30",
+   "years": null,
+   "summary": "About Us QuantWare is building the world\u2019s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO\u2122 technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change t",
+   "first_seen": "2026-12-31",
    "is_new": true
-  },
-  {
-   "id": "https-remoteok-com-remote-jobs-remote-associate-creative-director-market-access-eversana-1139422",
-   "title": "Associate Creative Director, Market Access",
-   "company": "EVERSANA",
-   "location": "US Only",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-creative-director-market-access-eversana-1139422",
-   "score": 25,
-   "matched": [
-    "copywriting",
-    "storytelling",
-    "mentor",
-    "agency",
-    "10+ years"
-   ],
-   "years": 10,
-   "summary": "Company Description EVERSANA INTOUCH\u00c2\u00ae\u00e2\u0080\u00afis a global, full-service marketing agency network serving the life sciences industry, and is the first \u00e2\u0080\u0093 and only \u00e2\u0080\u0093 agency network to be part of a fully integrated commercialization platform through EVERSANA\u00c2\u00ae. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients.\u00c2 We get fired up when peo",
-   "first_seen": "2026-12-24",
-   "is_new": false
   },
   {
    "id": "https-www-arbeitnow-nl-jobs-companies-mollie-brand-design-lead-amsterdam-215751",
@@ -617,24 +547,6 @@
    "years": null,
    "summary": "TL;DR You're a communications professional who can plan and execute the work that advances Lovable's objectives across EU and Swedish policy environments, making sure our voice is heard on the issues that matter most. You'll pair sharp corporate communications with real policy fluency \u2014 working closely with internal teams and external partners to help policymakers, media, and other stakeholders un",
    "first_seen": "2026-10-27",
-   "is_new": false
-  },
-  {
-   "id": "https-www-arbeitnow-nl-jobs-companies-athora-netherlands-senior-customer-communication-strategist-amsterdam-410768",
-   "title": "Senior Customer Communication Strategist",
-   "company": "Athora Netherlands",
-   "location": "Amsterdam, Noord-Holland, Nederland",
-   "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/senior-customer-communication-strategist-amsterdam-410768",
-   "score": 18,
-   "matched": [
-    "tone of voice",
-    "storytelling",
-    "llm",
-    "ai"
-   ],
-   "years": null,
-   "summary": "Als Senior Customer Communication Strategist word je onderdeel van het Channel Experience team binnen Customer Experience & Marketing. Je rapporteert aan de Head of Customer Experience & Marketing en maakt deel uit van het kernteam. Samen werken we aan een herkenbare, relevante en consistente klantbeleving van Zwitserleven, over alle kanalen en customer journeys. Wat je over ons moet weten? Wij zi",
-   "first_seen": "2026-12-26",
    "is_new": false
   },
   {
