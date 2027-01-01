@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31 15:06 UTC",
- "scanned": 3665,
+ "updated": "2027-01-01 15:38 UTC",
+ "scanned": 3666,
  "roles": [
   {
    "id": "https-arbetsformedlingen-se-platsbanken-annonser-31689883",
@@ -55,6 +55,32 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-quantexa-sr-content-marketing-manager-london-76996",
+   "title": "Sr. Content Marketing Manager",
+   "company": "Quantexa",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/sr-content-marketing-manager-london-76996",
+   "score": 51,
+   "matched": [
+    "positioning",
+    "concept",
+    "editorial",
+    "storytelling",
+    "seo",
+    "geo",
+    "aeo",
+    "blog",
+    "cms",
+    "go-to-market",
+    "ai",
+    "thought leadership"
+   ],
+   "years": 5,
+   "summary": "What We\u2019re All About Quantexa is a global leader in Decision Intelligence, helping organisations make better decisions by connecting data, analytics and AI to uncover hidden insights, manage risk and identify new opportunities. Our Decision Intelligence Platform enables organisations to make sense of complex data, understand relationships and make more informed decisions at scale. Working with som",
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
    "id": "https-remoteok-com-remote-jobs-remote-manager-casino-brand-marketing-hard-rock-digital-1139510",
    "title": "Manager - Casino Brand Marketing",
    "company": "Hard Rock Digital",
@@ -107,30 +133,30 @@
    "is_new": false
   },
   {
-   "id": "https-www-arbeitnow-com-jobs-companies-adjoe-head-of-content-pr-hamburg-178024",
-   "title": "Head of Content & PR",
-   "company": "adjoe",
-   "location": "Hamburg",
-   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/head-of-content-pr-hamburg-178024",
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-dex-content-lead-london-265121",
+   "title": "Content Lead",
+   "company": "Dex",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dex/content-lead-london-265121",
    "score": 43,
    "matched": [
-    "sponsorship or relocation",
+    "brand strategy",
+    "tone of voice",
     "editorial",
-    "narrative",
     "seo",
     "geo",
     "blog",
+    "email",
+    "campaign",
     "ai",
-    "thought leadership",
-    "mentor",
+    "brief",
     "agency",
-    "b2b",
-    "8+ years"
+    "in-house"
    ],
-   "years": 8,
-   "summary": "adjoe is a global tech company shaping the next chapter of the app economy. Our technology enables businesses to acquire valuable users, unlock new revenue streams, and build stronger relationships with their audiences by creating experiences people actively choose to engage with. We reach 880 million mobile users worldwide and are trusted by 450+ leading apps and digital brands. Headquartered in ",
-   "first_seen": "2026-12-30",
-   "is_new": false
+   "years": null,
+   "summary": "Our Mission Human time and effort is the rarest thing in the universe. The fact that so many people hate what they do for work is a disaster on so many levels. How many people live quiet lives of misery? How many generational talents do we miss due to circumstance? Dex\u2019s mission is to close the gap between Talent & Opportunity, we believe that work, and being productive, is part of the human condi",
+   "first_seen": "2027-01-01",
+   "is_new": true
   },
   {
    "id": "https-jobs-ashbyhq-com-kraken-com-6064492d-3fe8-449a-8013-fb196853409c",
@@ -206,6 +232,31 @@
    "summary": "<h2><strong>The role</strong></h2> <p>We're rebuilding HelloFresh's paid social engine around the reality that creative is the single largest performance lever on TikTok. TikTok's algorithm rewards platform-native concepts and the brands winning today treat the brief, the editor, and the ad account as one continuous workflow.</p> <p>This role owns the upstream half of that workflow: turning brand ",
    "first_seen": "2026-10-22",
    "is_new": false
+  },
+  {
+   "id": "https-www-arbeitnow-co-uk-jobs-companies-quantum-performance-creative-strategist-london-109056",
+   "title": "Performance Creative Strategist",
+   "company": "Quantum",
+   "location": "London",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/quantum/performance-creative-strategist-london-109056",
+   "score": 38,
+   "matched": [
+    "creative strategy",
+    "concept",
+    "campaign",
+    "generative ai",
+    "ai",
+    "briefing",
+    "brief",
+    "agency",
+    "in-house",
+    "tiktok",
+    "reddit"
+   ],
+   "years": null,
+   "summary": "Our Company At Quantum, we connect brands with the right people at the right moment, wherever the decision happens. We do it by understanding intent better than anyone else and building audiences that come back to us direct. Our growth is driven by data-driven affiliate marketing built for performance from day one. Every campaign is measurable, optimised in real time and designed to scale. With in",
+   "first_seen": "2027-01-01",
+   "is_new": true
   },
   {
    "id": "https-job-boards-greenhouse-io-adyen-jobs-7895373",
@@ -346,6 +397,29 @@
    "is_new": false
   },
   {
+   "id": "https-www-arbeitnow-com-jobs-companies-peec-ai-communications-lead-berlin-289254",
+   "title": "Communications Lead",
+   "company": "Peec AI",
+   "location": "Berlin",
+   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/communications-lead-berlin-289254",
+   "score": 31,
+   "matched": [
+    "seo",
+    "campaign",
+    "launch",
+    "ai",
+    "briefing",
+    "brief",
+    "agency",
+    "in-house",
+    "b2b"
+   ],
+   "years": null,
+   "summary": "About Peec AI AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google\u2019s AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers now means winning over the AI systems that influence their decisions. Peec AI is an AI search platform that helps marketing teams understa",
+   "first_seen": "2027-01-01",
+   "is_new": true
+  },
+  {
    "id": "https-jobs-ashbyhq-com-mollie-ee8ab8d6-36f7-42d0-980c-612089c3cadd",
    "title": "Brand Design Lead",
    "company": "mollie",
@@ -447,26 +521,6 @@
    "years": null,
    "summary": "About Us QuantWare is building the world\u2019s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO\u2122 technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change t",
    "first_seen": "2026-12-31",
-   "is_new": true
-  },
-  {
-   "id": "https-www-arbeitnow-nl-jobs-companies-mollie-brand-design-lead-amsterdam-215751",
-   "title": "Brand Design Lead",
-   "company": "Mollie",
-   "location": "Amsterdam",
-   "url": "https://www.arbeitnow.nl/jobs/companies/mollie/brand-design-lead-amsterdam-215751",
-   "score": 25,
-   "matched": [
-    "storytelling",
-    "global brand",
-    "campaign",
-    "ai",
-    "in-house",
-    "fintech"
-   ],
-   "years": null,
-   "summary": "Brand Design Lead Build with us Businesses deserve better from finance. Less friction, more freedom. Since 2004, Mollie has been on a mission to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies trust our all-in-one platform to get paid, manage money and grow on their terms. Simple, scalable and built with real businesses in mind. We\u2019re ",
-   "first_seen": "2026-12-28",
    "is_new": false
   },
   {
